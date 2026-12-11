@@ -1,0 +1,55 @@
+{% set first_host = hostvars[ansible_play_hosts_all[0]] %}
+{% set valid_nodes = [] %}
+{% for host in ansible_play_hosts_all %}
+{% set hvars = hostvars[host] %}
+{% if hvars.ethernet_interfaces is defined or hvars.management_interfaces is defined %}
+{% set _ = valid_nodes.append(hvars.hostname | default(host)) %}
+{% endif %}
+{% endfor %}
+name: {{ first_host.metadata.fabric_name | default('arista-avd-fabric') }}
+prefix: ""
+mgmt:
+  network: mgmt
+  ipv4-subnet: 172.20.96.0/24
+
+topology:
+  kinds:
+    arista_ceos:
+      image: ceos:4.34.8M
+      cpu: 1
+      memory: 2Gb
+      startup-config: basic.txt
+  defaults:
+    kind: arista_ceos
+  nodes:
+{% for host in ansible_play_hosts_all %}
+{% set hvars = hostvars[host] %}
+{% if hvars.ethernet_interfaces is defined or hvars.management_interfaces is defined %}
+    {{ hvars.hostname | default(host) }}:
+      kind: arista_ceos
+{% if hvars.management_interfaces is defined and hvars.management_interfaces | length > 0 %}
+      mgmt-ipv4: {{ hvars.management_interfaces[0].ip_address.split('/')[0] }}
+{% endif %}
+{% endif %}
+{% endfor %}
+
+  links:
+{% set ns = namespace(seen_links=[]) %}
+{% for host in ansible_play_hosts_all %}
+{% set hvars = hostvars[host] %}
+{% set local_node = hvars.hostname | default(host) %}
+{% for eth in hvars.ethernet_interfaces | default([]) %}
+{% set meta = eth.metadata | default({}) %}
+{% if meta.peer is defined and meta.peer_interface is defined and meta.peer in valid_nodes %}
+{% set local_intf = eth.name | replace('Ethernet', 'eth') %}
+{% set peer_intf = meta.peer_interface | replace('Ethernet', 'eth') %}
+{% set endpoint_a = local_node ~ ':' ~ local_intf %}
+{% set endpoint_b = meta.peer ~ ':' ~ peer_intf %}
+{% set link_pair = [endpoint_a, endpoint_b] | sort %}
+{% if link_pair not in ns.seen_links %}
+{% set _ = ns.seen_links.append(link_pair) %}
+    - endpoints: ["{{ endpoint_a }}", "{{ endpoint_b }}"]
+{% endif %}
+{% endif %}
+{% endfor %}
+{% endfor %}

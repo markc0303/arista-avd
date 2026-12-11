@@ -1,0 +1,23 @@
+---
+- name: Generate Containerlab Topology from AVD Structured Configs
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Check if structured config exists for host
+      ansible.builtin.stat:
+        path: "intended/structured_configs/{{ inventory_hostname }}.yml"
+      register: sc_file
+      delegate_to: localhost
+
+    - name: Load AVD structured configs
+      ansible.builtin.include_vars:
+        file: "intended/structured_configs/{{ inventory_hostname }}.yml"
+      when: sc_file.stat.exists
+
+    - name: Render Containerlab topology file
+      ansible.builtin.template:
+        src: templates/clab_topology.j2
+        dest: "topology.clab.yml"
+      run_once: true
+      delegate_to: localhost

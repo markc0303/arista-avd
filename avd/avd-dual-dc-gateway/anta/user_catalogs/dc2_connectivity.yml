@@ -1,0 +1,40 @@
+anta.tests.connectivity:
+  - VerifyReachability:
+      filters:
+        tags: [dc2-spine]
+      result_overwrite:
+        categories:
+          - Reachability
+        description: Verify Loopback0 reachability to spine/peer loopbacks  
+      hosts:
+        - source: Loopback0
+          destination: 10.255.201.4
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.201.5
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.201.6
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.201.7
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.201.8
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+

@@ -1,0 +1,5 @@
+Device,Test Name,Test Status,Message(s),Test description,Test category
+dc1-spine1,VerifyReachability,success,,Verify Loopback0 reachability to spine/peer loopbacks,Reachability
+dc1-spine2,VerifyReachability,success,,Verify Loopback0 reachability to spine/peer loopbacks,Reachability
+dc2-spine1,VerifyReachability,success,,Verify Loopback0 reachability to spine/peer loopbacks,Reachability
+dc2-spine2,VerifyReachability,success,,Verify Loopback0 reachability to spine/peer loopbacks,Reachability
