@@ -1,0 +1,39 @@
+---
+all:
+  children:
+    FABRIC:
+      children:
+        DC1:
+          children:
+            DC1_SPINES:
+              hosts:
+                dc1-spine1:
+                  ansible_host: 172.20.96.11
+                dc1-spine2:
+                  ansible_host: 172.20.96.12
+                dc1-spine3:
+                  ansible_host: 172.20.96.13
+            DC1_L3_LEAVES:
+              hosts:
+                dc1-leafa-01:
+                  ansible_host: 172.20.96.101
+                dc1-leafa-02:
+                  ansible_host: 172.20.96.102
+                dc1-leafa-03:
+                  ansible_host: 172.20.96.103
+                dc1-leafa-04:
+                  ansible_host: 172.20.96.104
+                dc1-leafb-01:
+                  ansible_host: 172.20.96.111
+                dc1-leafb-02:
+                  ansible_host: 172.20.96.112
+                dc1-leafb-03:
+                  ansible_host: 172.20.96.113
+                dc1-leafb-04:
+                  ansible_host: 172.20.96.114
+    NETWORK_SERVICES:
+      children:
+        DC1_L3_LEAVES:
+    CONNECTED_ENDPOINTS:
+      children:
+        DC1_L3_LEAVES:

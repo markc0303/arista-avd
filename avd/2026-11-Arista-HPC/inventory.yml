@@ -1,0 +1,119 @@
+---
+all:
+  children:
+    FABRIC:
+      children:
+        DC1:
+          children:
+            DC1_SPINES:
+              hosts:
+                n3-ethf-sp01:
+                  ansible_host: 10.219.32.1
+                n3-ethf-sp02:
+                  ansible_host: 10.219.32.2
+                n3-ethf-sp03:
+                  ansible_host: 10.219.32.3
+            DC1_L3_LEAVES:
+              hosts:
+                n3-ethf-lf01:
+                  ansible_host: 10.219.32.4
+                n3-ethf-lf02:
+                  ansible_host: 10.219.32.5
+                n3-ethf-lf03:
+                  ansible_host: 10.219.32.6
+                n3-ethf-lf04:
+                  ansible_host: 10.219.32.7
+                n3-ethf-lf05:
+                  ansible_host: 10.219.32.8
+                n3-ethf-lf06:
+                  ansible_host: 10.219.32.9
+                n3-ethf-lf07:
+                  ansible_host: 10.219.32.10
+                n3-ethf-lf08:
+                  ansible_host: 10.219.32.11
+                n3-ethf-lf09:
+                  ansible_host: 10.219.32.12
+                n3-ethf-lf10:
+                  ansible_host: 10.219.32.13
+                n3-ethf-lf11:
+                  ansible_host: 10.219.32.14
+                n3-ethf-lf12:
+                  ansible_host: 10.219.32.15
+                n3-ethf-lf13:
+                  ansible_host: 10.219.32.16
+                n3-ethf-lf14:
+                  ansible_host: 10.219.32.17
+                n3-ethf-lf15:
+                  ansible_host: 10.219.32.18
+                n3-ethf-lf16:
+                  ansible_host: 10.219.32.19
+                n3-ethf-lf17:
+                  ansible_host: 10.219.32.20
+                n3-ethf-lf18:
+                  ansible_host: 10.219.32.21
+                n3-ethf-lf19:
+                  ansible_host: 10.219.32.22
+                n3-ethf-lf20:
+                  ansible_host: 10.219.32.23
+                n3-ethf-lf21:
+                  ansible_host: 10.219.32.24
+                n3-ethf-lf22:
+                  ansible_host: 10.219.32.25
+                n3-ethf-lf23:
+                  ansible_host: 10.219.32.26
+                n3-ethf-lf24:
+                  ansible_host: 10.219.32.27
+                n3-ethf-lf25:
+                  ansible_host: 10.219.32.28
+                n3-ethf-lf26:
+                  ansible_host: 10.219.32.29
+                # n3-ethf-lf27:
+                #   ansible_host: 10.219.32.30
+                # n3-ethf-lf28:
+                #   ansible_host: 10.219.32.31
+                # n3-ethf-lf29:
+                #   ansible_host: 10.219.32.32
+                # n3-ethf-lf30:
+                #   ansible_host: 10.219.32.33
+                # n3-ethf-lf31:
+                #   ansible_host: 10.219.32.34
+                # n3-ethf-lf32:
+                #   ansible_host: 10.219.32.35
+                # n3-ethf-lf33:
+                #   ansible_host: 10.219.32.36
+                # n3-ethf-lf34:
+                #   ansible_host: 10.219.32.37
+                # n3-ethf-lf35:
+                #   ansible_host: 10.219.32.38
+                # n3-ethf-lf36:
+                #   ansible_host: 10.219.32.39
+                # n3-ethf-lf37:
+                #   ansible_host: 10.219.32.40
+                # n3-ethf-lf38:
+                #   ansible_host: 10.219.32.41
+                # n3-ethf-lf39:
+                #   ansible_host: 10.219.32.42
+                # n3-ethf-lf40:
+                #   ansible_host: 10.219.32.43
+                # n3-ethf-lf41:
+                #   ansible_host: 10.219.32.44
+                # n3-ethf-lf42:
+                #   ansible_host: 10.219.32.45
+                # n3-ethf-lf43:
+                #   ansible_host: 10.219.32.46
+                # n3-ethf-lf44:
+                #   ansible_host: 10.219.32.47
+                # n3-eths-lf01:
+                #   ansible_host: 10.219.32.48
+                # n3-eths-lf02:
+                #   ansible_host: 10.219.32.49
+                # n3-ethf-br01:
+                #   ansible_host: 10.219.32.50
+                # n3-ethf-br02:
+                #   ansible_host: 10.219.32.51
+    # NETWORK_SERVICES:
+    #   children:
+    #     DC1_L3_LEAVES:
+    # CONNECTED_ENDPOINTS:
+    #   children:
+    #     DC1_L3_LEAVES:

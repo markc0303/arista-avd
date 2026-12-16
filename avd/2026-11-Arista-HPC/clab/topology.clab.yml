@@ -1,0 +1,93 @@
+name: FABRIC
+prefix: ""
+mgmt:
+  network: mgmt
+  ipv4-subnet: 172.20.96.0/24
+
+topology:
+  kinds:
+    arista_ceos:
+      image: ceos:4.34.8M
+      cpu: 1
+      memory: 2Gb
+      startup-config: basic.txt
+  defaults:
+    kind: arista_ceos
+  nodes:
+    dc1-leafa-01:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.101
+    dc1-leafa-02:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.102
+    dc1-leafa-03:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.103
+    dc1-leafa-04:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.104
+    dc1-leafb-01:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.111
+    dc1-leafb-02:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.112
+    dc1-leafb-03:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.113
+    dc1-leafb-04:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.114
+    dc1-leaf1c:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.251
+    dc1-leaf2c:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.252
+    dc1-spine1:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.11
+    dc1-spine2:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.12
+    dc1-spine3:
+      kind: arista_ceos
+      mgmt-ipv4: 172.20.96.13
+
+  links:
+    - endpoints: ["dc1-leafa-01:eth49/1", "dc1-leafa-02:eth49/1"]
+    - endpoints: ["dc1-leafa-01:eth50/1", "dc1-leafa-02:eth50/1"]
+    - endpoints: ["dc1-leafa-01:eth1", "dc1-leaf1c:eth1"]
+    - endpoints: ["dc1-leafa-01:eth51/1", "dc1-spine1:eth1/1"]
+    - endpoints: ["dc1-leafa-01:eth52/1", "dc1-spine2:eth1/1"]
+    - endpoints: ["dc1-leafa-01:eth53/1", "dc1-spine3:eth1/1"]
+    - endpoints: ["dc1-leafa-02:eth1", "dc1-leaf1c:eth2"]
+    - endpoints: ["dc1-leafa-02:eth8", "dc1-leaf2c:eth2"]
+    - endpoints: ["dc1-leafa-02:eth51/1", "dc1-spine1:eth1/2"]
+    - endpoints: ["dc1-leafa-02:eth52/1", "dc1-spine2:eth1/2"]
+    - endpoints: ["dc1-leafa-02:eth53/1", "dc1-spine3:eth1/2"]
+    - endpoints: ["dc1-leafa-03:eth49/1", "dc1-leafa-04:eth49/1"]
+    - endpoints: ["dc1-leafa-03:eth50/1", "dc1-leafa-04:eth50/1"]
+    - endpoints: ["dc1-leafa-03:eth51/1", "dc1-spine1:eth1/3"]
+    - endpoints: ["dc1-leafa-03:eth52/1", "dc1-spine2:eth1/3"]
+    - endpoints: ["dc1-leafa-03:eth53/1", "dc1-spine3:eth1/3"]
+    - endpoints: ["dc1-leafa-04:eth51/1", "dc1-spine1:eth1/4"]
+    - endpoints: ["dc1-leafa-04:eth52/1", "dc1-spine2:eth1/4"]
+    - endpoints: ["dc1-leafa-04:eth53/1", "dc1-spine3:eth1/4"]
+    - endpoints: ["dc1-leafb-01:eth49/1", "dc1-leafb-02:eth49/1"]
+    - endpoints: ["dc1-leafb-01:eth50/1", "dc1-leafb-02:eth50/1"]
+    - endpoints: ["dc1-leafb-01:eth1/1", "dc1-spine1:eth2/1"]
+    - endpoints: ["dc1-leafb-01:eth2/1", "dc1-spine2:eth2/1"]
+    - endpoints: ["dc1-leafb-01:eth3/1", "dc1-spine3:eth2/1"]
+    - endpoints: ["dc1-leafb-01:eth8", "dc1-leaf2c:eth1"]
+    - endpoints: ["dc1-leafb-02:eth1/1", "dc1-spine1:eth3/1"]
+    - endpoints: ["dc1-leafb-02:eth2/1", "dc1-spine2:eth3/1"]
+    - endpoints: ["dc1-leafb-02:eth3/1", "dc1-spine3:eth3/1"]
+    - endpoints: ["dc1-leafb-03:eth49/1", "dc1-leafb-04:eth49/1"]
+    - endpoints: ["dc1-leafb-03:eth50/1", "dc1-leafb-04:eth50/1"]
+    - endpoints: ["dc1-leafb-03:eth1/1", "dc1-spine1:eth4/1"]
+    - endpoints: ["dc1-leafb-03:eth2/1", "dc1-spine2:eth4/1"]
+    - endpoints: ["dc1-leafb-03:eth3/1", "dc1-spine3:eth4/1"]
+    - endpoints: ["dc1-leafb-04:eth1/1", "dc1-spine1:eth5/1"]
+    - endpoints: ["dc1-leafb-04:eth2/1", "dc1-spine2:eth5/1"]
+    - endpoints: ["dc1-leafb-04:eth3/1", "dc1-spine3:eth5/1"]

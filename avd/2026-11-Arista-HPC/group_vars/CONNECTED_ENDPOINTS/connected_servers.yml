@@ -1,0 +1,32 @@
+---
+# Definition of connected endpoints in the fabric.
+servers:
+  - name: dc1-leafa-server1
+    rack: Rack-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet1, Ethernet1]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11-13
+        native_vlan: 1527
+        mode: trunk
+        speed: 100g
+        port_channel:
+          mode: active
+          lacp_fallback: 
+            mode: static
+
+  - name: dc1-leaf1-server2
+    rack: Rack-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet2, Ethernet2]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        speed: 100g
+        port_channel:
+          mode: active
+
+
+

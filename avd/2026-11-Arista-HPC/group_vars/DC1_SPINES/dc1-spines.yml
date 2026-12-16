@@ -1,0 +1,26 @@
+---
+type: spine
+spine:
+  defaults:
+    loopback_ipv4_pool: 10.216.254.0/24
+    # Autonous System Number for BGP
+    bgp_as: 65000
+    raw_eos_cli: load-interval default 1 
+    platform: 7060DX5-64
+  # Define variables per node
+    # structured_config:
+    #   ethernet_interfaces:
+    #     - name: Ethernet55/1
+    #       speed: forced 10full
+    #     - name: Ethernet56/1
+    #       speed: forced 10full   
+  nodes:
+    - name: n3-ethf-sp01
+      id: 1
+      mgmt_ip: 10.219.32.1/24        
+    - name: n3-ethf-sp02
+      id: 2
+      mgmt_ip: 10.219.32.2/24
+    - name: n3-ethf-sp03
+      id: 3
+      mgmt_ip: 10.219.32.3/24

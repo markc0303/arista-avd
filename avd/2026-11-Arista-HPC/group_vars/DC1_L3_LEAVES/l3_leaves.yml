@@ -1,0 +1,304 @@
+---
+type: l3leaf
+l3leaf:
+  defaults:
+    loopback_ipv4_pool: 10.216.254.0/24
+    loopback_ipv4_offset: 3
+    vtep_loopback_ipv4_pool: 10.255.102.0/24
+    uplink_switches: [ n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp03]
+    uplink_ipv4_pool: 10.216.1.0/22
+    mlag_peer_ipv4_pool: 10.255.252.0/24
+    mlag_peer_l3_ipv4_pool: 10.255.251.0/24
+    virtual_router_mac_address: 00:1c:73:00:00:aa
+    spanning_tree_priority: 4096
+    spanning_tree_mode: mstp
+    raw_eos_cli: load-interval default 1 
+    mgmt_interface: Management1 
+    max_uplink_switches: 3
+    max_parallel_uplinks: 4       
+    
+  node_groups:        
+    - group: DC1_L3_LEAFB-ML1 #7060-DX5-64S
+      bgp_as: 65101
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf01
+          id: 1
+          mgmt_ip: 10.219.32.4/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1, Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1, Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf02
+          id: 2
+          mgmt_ip: 10.219.32.5/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1, Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1, Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+
+    - group: DC1_L3_LEAFB-ML2 #7060-DX5-64S
+      bgp_as: 65102
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf03
+          id: 3
+          mgmt_ip: 10.219.32.6/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1, Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1, Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf04
+          id: 4
+          mgmt_ip: 10.219.32.7/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1, Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1, Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+
+    - group: DC1_L3_LEAFB-ML3 #7060-DX5-64S
+      bgp_as: 65103
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf05
+          id: 5
+          mgmt_ip: 10.219.32.8/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1, Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1, Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf06
+          id: 6
+          mgmt_ip: 10.219.32.9/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1, Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1, Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+
+    - group: DC1_L3_LEAFB-ML4 #7060-DX5-64S
+      bgp_as: 65104
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf07
+          id: 7
+          mgmt_ip: 10.219.32.10/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1, Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1, Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf08
+          id: 8
+          mgmt_ip: 10.219.32.11/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1, Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1, Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+
+    - group: DC1_L3_LEAFB-ML5 #7060-DX5-64S
+      bgp_as: 65105
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf09
+          id: 9
+          mgmt_ip: 10.219.32.12/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1, Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1, Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf10
+          id: 10
+          mgmt_ip: 10.219.32.13/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1, Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1, Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]          
+
+    - group: DC1_L3_LEAFB-ML6 #7060-DX5-64S
+      bgp_as: 65106
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf11
+          id: 11
+          mgmt_ip: 10.219.32.14/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1, Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1, Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf12
+          id: 12
+          mgmt_ip: 10.219.32.15/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1, Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1, Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]                    
+
+    - group: DC1_L3_LEAFB-ML7 #7060-DX5-64S
+      bgp_as: 65107
+      platform: 7060DX5-64 
+      nodes:
+        - name: n3-ethf-lf13
+          id: 13
+          mgmt_ip: 10.219.32.16/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1, Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1, Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]
+        - name: n3-ethf-lf14
+          id: 14
+          mgmt_ip: 10.219.32.17/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
+          uplink_switch_interfaces: [Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1]
+          uplink_interface_speed: "400g"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
+          mlag_interfaces: [Ethernet63-64/1]               
+
+    - group: DC1_L3_LEAFB-ML8 #7050SX3-48YC8C
+      bgp_as: 65108
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf15
+          id: 15
+          mgmt_ip: 10.219.32.18/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet57/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf16
+          id: 16
+          mgmt_ip: 10.219.32.19/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet57/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]               
+
+    - group: DC1_L3_LEAFB-ML9 #7050SX3-48YC8C
+      bgp_as: 65109
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf17
+          id: 17
+          mgmt_ip: 10.219.32.20/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet57/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf18
+          id: 18
+          mgmt_ip: 10.219.32.21/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet57/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]              
+
+    - group: DC1_L3_LEAFB-ML10 #7050SX3-48YC8C
+      bgp_as: 65110
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf19
+          id: 19
+          mgmt_ip: 10.219.32.22/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet57/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf20
+          id: 20
+          mgmt_ip: 10.219.32.23/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet57/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]              
+
+    - group: DC1_L3_LEAFB-ML11 #7050SX3-48YC8C
+      bgp_as: 65111
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf21
+          id: 21
+          mgmt_ip: 10.219.32.24/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet57/7]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf22
+          id: 22
+          mgmt_ip: 10.219.32.25/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet57/7]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]                 
+
+    - group: DC1_L3_LEAFB-ML12 #7050SX3-48YC8C
+      bgp_as: 65112
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf23
+          id: 23
+          mgmt_ip: 10.219.32.26/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet58/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf24
+          id: 24
+          mgmt_ip: 10.219.32.27/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet58/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]                           
+
+    - group: DC1_L3_LEAFB-ML13 #7050SX3-48YC8C
+      bgp_as: 65113
+      platform: 7050X3 
+      nodes:
+        - name: n3-ethf-lf25
+          id: 25
+          mgmt_ip: 10.219.32.28/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet58/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf26
+          id: 26
+          mgmt_ip: 10.219.32.29/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet58/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]                                     

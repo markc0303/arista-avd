@@ -1,0 +1,127 @@
+---
+servers:
+  - name: server1
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet1, Ethernet1]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        speed: 100g
+        mode: access
+        port_channel:
+          mode: active
+  - name: server2
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet2, Ethernet2]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server3
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet3, Ethernet3]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server4
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet4, Ethernet4]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server5
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet5, Ethernet5]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server6
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet6, Ethernet6]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server7
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet7, Ethernet7]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server8
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet8, Ethernet8]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server9
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet9, Ethernet9]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server10
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet10, Ethernet10]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server11
+    rack: R-01
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet11, Ethernet11]
+        switches: [dc1-leafa-01, dc1-leafa-02]
+        vlans: 11
+        mode: access
+        port_channel:
+          mode: active
+  - name: server12
+    rack: R-02
+    adapters:
+      - endpoint_ports: [eth0, eth1]
+        switch_ports: [Ethernet1, Ethernet1]
+        switches: [dc1-leafa-03, dc1-leafa-04]
+        vlans: 11-12
+        native_vlan: 1234
+        speed: 200g
+        mode: trunk
+        port_channel:
+          mode: active
+          lacp_fallback:
+            mode: static

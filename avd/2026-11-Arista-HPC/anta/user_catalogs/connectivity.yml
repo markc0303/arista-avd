@@ -1,0 +1,21 @@
+anta.tests.connectivity:
+  - VerifyReachability:
+      hosts:
+        - source: Loopback0
+          destination: 10.255.101.1
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.101.2
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true
+        - source: Loopback0
+          destination: 10.255.101.8
+          vrf: default
+          df_bit: True
+          size: 100
+          reachable: true                              

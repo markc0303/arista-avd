@@ -1,0 +1,43 @@
+---
+type: l3leaf
+l3leaf:
+  defaults:
+    loopback_ipv4_pool: 10.255.101.0/24
+    loopback_ipv4_offset: 3
+    vtep_loopback_ipv4_pool: 10.255.102.0/24
+    uplink_switches: [ dc1-spine1, dc1-spine2, dc1-spine3]
+    uplink_ipv4_pool: 10.255.103.0/24
+    mlag_peer_ipv4_pool: 10.255.252.0/24
+    mlag_peer_l3_ipv4_pool: 10.255.251.0/24
+    virtual_router_mac_address: 00:1c:73:00:00:aa
+    spanning_tree_priority: 4096
+    spanning_tree_mode: mstp
+    raw_eos_cli: load-interval default 1 
+    mgmt_interface: Management1 
+
+  # 7050SX3-48YC8  
+  node_groups:    
+    - group: DC1_L3_LEAFA-ML1
+      bgp_as: 65101
+      nodes:
+        - name: dc1-leafa-01
+          id: 1
+          platform: 7050SX3-48YC8
+          mgmt_ip: 172.20.96.101/24
+          uplink_switches: [ dc1-spine1, dc1-spine2, dc1-spine3 ]
+          uplink_switch_interfaces: [ Ethernet1/1, Ethernet1/1, Ethernet1/1 ]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interface_speed: "forced 100gfull"
+          uplink_interfaces: [ Ethernet51/1, Ethernet52/1, Ethernet53/1 ]
+          mlag_interfaces: [ Ethernet49/1, Ethernet50/1 ]
+        - name: dc1-leafa-02
+          id: 2
+          platform: 7050SX3-48YC8
+          mgmt_ip: 172.20.96.102/24
+          uplink_switches: [ dc1-spine1, dc1-spine2, dc1-spine3 ]
+          uplink_switch_interfaces: [ Ethernet1/2, Ethernet1/2, Ethernet1/2 ]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interface_speed: "forced 100gfull"
+          uplink_interfaces: [ Ethernet51/1, Ethernet52/1, Ethernet53/1 ]
+          mlag_interfaces: [ Ethernet49-50/1 ]
+

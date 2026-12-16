@@ -1,0 +1,6 @@
+Device,Test Name,Test Status,Message(s),Test description,Test category
+dc1-borderleaf1,VerifyReachability,success,,Test network reachability to one or many destination IP(s).,Connectivity
+dc1-leaf1a,VerifyReachability,success,,Test network reachability to one or many destination IP(s).,Connectivity
+dc1-leaf1b,VerifyReachability,success,,Test network reachability to one or many destination IP(s).,Connectivity
+dc1-leaf2a,VerifyReachability,success,,Test network reachability to one or many destination IP(s).,Connectivity
+dc1-leaf2b,VerifyReachability,success,,Test network reachability to one or many destination IP(s).,Connectivity

@@ -1,0 +1,260 @@
+aaa_root:
+  disabled: true
+clock:
+  timezone: Asia/Taipei
+config_end: true
+enable_password:
+  disabled: true
+eos_cli: load-interval default 1
+ethernet_interfaces:
+- name: Ethernet55/1
+  description: MLAG_n3-ethf-lf25_Ethernet55/1
+  shutdown: false
+  channel_group:
+    id: 551
+    mode: active
+  metadata:
+    peer: n3-ethf-lf25
+    peer_interface: Ethernet55/1
+    peer_type: mlag_peer
+- name: Ethernet56/1
+  description: MLAG_n3-ethf-lf25_Ethernet56/1
+  shutdown: false
+  channel_group:
+    id: 551
+    mode: active
+  metadata:
+    peer: n3-ethf-lf25
+    peer_interface: Ethernet56/1
+    peer_type: mlag_peer
+- name: Ethernet54/1
+  description: P2P_n3-ethf-sp02_Ethernet58/3
+  shutdown: false
+  speed: 100g
+  mtu: 9214
+  ip_address: 10.216.2.89/31
+  metadata:
+    peer: n3-ethf-sp02
+    peer_interface: Ethernet58/3
+    peer_type: spine
+  switchport:
+    enabled: false
+hostname: n3-ethf-lf26
+ip_domain_lookup:
+  source_interfaces:
+  - name: Management1
+    vrf: MGMT
+ip_igmp_snooping:
+  globally_enabled: true
+ip_name_server:
+  vrfs:
+  - name: MGMT
+    servers:
+    - ip_address: 192.168.1.1
+ip_routing: true
+ip_virtual_router_mac_address: 00:1c:73:00:00:aa
+local_users:
+- name: admin
+  privilege: 15
+  role: network-admin
+  sha512_password: $6$hRPpt0mRKg1IbLxq$zuZlB/ozlYBXH6ObqfpWavwOnVRwRJMb5tL/PjjXWUdG0osH2RadZBsPvUDUiqP8DAJ34E4hPky5xAhzvkMH40
+- name: arista
+  privilege: 15
+  role: network-admin
+  sha512_password: $6$GX5WBIf4Gt/N8VVV$sJGc.25dcxHjMa5DiyFd/BQEs/olKOzvyHiELq0HYFJlc905Fet16XF3lbNBDllpldRlRU0q27SQm4dsg7f9h/
+loopback_interfaces:
+- name: Loopback0
+  description: ROUTER_ID
+  shutdown: false
+  ip_address: 10.216.254.29/32
+- name: Loopback1
+  description: VXLAN_TUNNEL_SOURCE
+  shutdown: false
+  ip_address: 10.255.102.28/32
+management_api_http:
+  enable_https: true
+  enable_vrfs:
+  - name: MGMT
+management_interfaces:
+- name: Management1
+  description: OOB_MANAGEMENT
+  shutdown: false
+  vrf: MGMT
+  ip_address: 10.219.32.29/24
+  type: oob
+  gateway: 172.20.96.1
+metadata:
+  is_deployed: true
+  platform: 7050X3
+  fabric_name: FABRIC
+mlag_configuration:
+  domain_id: DC1_L3_LEAFB-ML13
+  local_interface: Vlan4094
+  peer_address: 10.255.252.48
+  peer_link: Port-Channel551
+  reload_delay_mlag: '300'
+  reload_delay_non_mlag: '330'
+ntp:
+  local_interface:
+    name: Management1
+    vrf: MGMT
+  servers:
+  - name: 10.1.9.14
+    preferred: true
+  vrf: MGMT
+port_channel_interfaces:
+- name: Port-Channel551
+  description: MLAG_n3-ethf-lf25_Port-Channel551
+  shutdown: false
+  switchport:
+    enabled: true
+    mode: trunk
+    trunk:
+      groups:
+      - MLAG
+prefix_lists:
+- name: PL-LOOPBACKS-EVPN-OVERLAY
+  sequence_numbers:
+  - sequence: 10
+    action: permit 10.216.254.0/24 eq 32
+  - sequence: 20
+    action: permit 10.255.102.0/24 eq 32
+route_maps:
+- name: RM-MLAG-PEER-IN
+  sequence_numbers:
+  - sequence: 10
+    type: permit
+    description: Make routes learned over MLAG Peer-link less preferred on spines to ensure optimal routing
+    set:
+    - origin incomplete
+- name: RM-CONN-2-BGP
+  sequence_numbers:
+  - sequence: 10
+    type: permit
+    match:
+    - ip address prefix-list PL-LOOPBACKS-EVPN-OVERLAY
+router_bfd:
+  multihop:
+    interval: 300
+    min_rx: 300
+    multiplier: 3
+router_bgp:
+  as: '65113'
+  router_id: 10.216.254.29
+  maximum_paths:
+    paths: 16
+    ecmp: 16
+  bgp:
+    default:
+      ipv4_unicast: false
+  peer_groups:
+  - name: MLAG-IPv4-UNDERLAY-PEER
+    metadata:
+      type: ipv4
+    remote_as: '65113'
+    description: n3-ethf-lf25
+    next_hop_self: true
+    send_community: all
+    maximum_routes: 256000
+    route_map_in: RM-MLAG-PEER-IN
+  - name: IPv4-UNDERLAY-PEERS
+    metadata:
+      type: ipv4
+    send_community: all
+    maximum_routes: 256000
+  - name: EVPN-OVERLAY-PEERS
+    metadata:
+      type: evpn
+    update_source: Loopback0
+    bfd: true
+    ebgp_multihop: 3
+    send_community: all
+    maximum_routes: 0
+  neighbors:
+  - ip_address: 10.255.251.48
+    peer_group: MLAG-IPv4-UNDERLAY-PEER
+    metadata:
+      peer: n3-ethf-lf25
+    description: n3-ethf-lf25_Vlan4093
+  - ip_address: 10.216.2.88
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65000'
+    metadata:
+      peer: n3-ethf-sp02
+    description: n3-ethf-sp02_Ethernet58/3
+  - ip_address: 10.216.254.2
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65000'
+    metadata:
+      peer: n3-ethf-sp02
+    description: n3-ethf-sp02_Loopback0
+  redistribute:
+    connected:
+      enabled: true
+      route_map: RM-CONN-2-BGP
+  address_family_evpn:
+    peer_groups:
+    - name: EVPN-OVERLAY-PEERS
+      activate: true
+  address_family_ipv4:
+    peer_groups:
+    - name: MLAG-IPv4-UNDERLAY-PEER
+      activate: true
+    - name: IPv4-UNDERLAY-PEERS
+      activate: true
+    - name: EVPN-OVERLAY-PEERS
+      activate: false
+service_routing_protocols_model: multi-agent
+spanning_tree:
+  mode: mstp
+  mst_instances:
+  - id: '0'
+    priority: 4096
+  no_spanning_tree_vlan: 4093-4094
+static_routes:
+- vrf: MGMT
+  prefix: 0.0.0.0/0
+  next_hop: 172.20.96.1
+transceiver_qsfp_default_mode_4x10: true
+vlan_interfaces:
+- name: Vlan4093
+  description: MLAG_L3
+  shutdown: false
+  ip_address: 10.255.251.49/31
+  mtu: 9214
+- name: Vlan4094
+  description: MLAG
+  shutdown: false
+  ip_address: 10.255.252.49/31
+  mtu: 9214
+  no_autostate: true
+vlan_internal_order:
+  allocation: ascending
+  range:
+    beginning: 1006
+    ending: 1199
+vlans:
+- id: 4093
+  name: MLAG_L3
+  trunk_groups:
+  - MLAG
+  metadata:
+    tenants:
+    - system
+- id: 4094
+  name: MLAG
+  trunk_groups:
+  - MLAG
+  metadata:
+    tenants:
+    - system
+vrfs:
+- name: MGMT
+  ip_routing: true
+vxlan_interface:
+  vxlan1:
+    description: n3-ethf-lf26_VTEP
+    vxlan:
+      source_interface: Loopback1
+      udp_port: 4789
+      virtual_router_encapsulation_mac_address: mlag-system-id

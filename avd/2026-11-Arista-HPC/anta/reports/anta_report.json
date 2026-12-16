@@ -1,0 +1,142 @@
+[
+    {
+        "name": "dc1-borderleaf1",
+        "test": "VerifyReachability",
+        "categories": [
+            "connectivity"
+        ],
+        "description": "Test network reachability to one or many destination IP(s).",
+        "result": "success",
+        "messages": [],
+        "atomic_results": [
+            {
+                "description": "Destination 10.255.101.1 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.2 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.8 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            }
+        ],
+        "custom_field": null
+    },
+    {
+        "name": "dc1-leaf1a",
+        "test": "VerifyReachability",
+        "categories": [
+            "connectivity"
+        ],
+        "description": "Test network reachability to one or many destination IP(s).",
+        "result": "success",
+        "messages": [],
+        "atomic_results": [
+            {
+                "description": "Destination 10.255.101.1 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.2 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.8 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            }
+        ],
+        "custom_field": null
+    },
+    {
+        "name": "dc1-leaf1b",
+        "test": "VerifyReachability",
+        "categories": [
+            "connectivity"
+        ],
+        "description": "Test network reachability to one or many destination IP(s).",
+        "result": "success",
+        "messages": [],
+        "atomic_results": [
+            {
+                "description": "Destination 10.255.101.1 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.2 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.8 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            }
+        ],
+        "custom_field": null
+    },
+    {
+        "name": "dc1-leaf2a",
+        "test": "VerifyReachability",
+        "categories": [
+            "connectivity"
+        ],
+        "description": "Test network reachability to one or many destination IP(s).",
+        "result": "success",
+        "messages": [],
+        "atomic_results": [
+            {
+                "description": "Destination 10.255.101.1 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.2 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.8 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            }
+        ],
+        "custom_field": null
+    },
+    {
+        "name": "dc1-leaf2b",
+        "test": "VerifyReachability",
+        "categories": [
+            "connectivity"
+        ],
+        "description": "Test network reachability to one or many destination IP(s).",
+        "result": "success",
+        "messages": [],
+        "atomic_results": [
+            {
+                "description": "Destination 10.255.101.1 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.2 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            },
+            {
+                "description": "Destination 10.255.101.8 from Loopback0 in VRF default",
+                "result": "success",
+                "messages": []
+            }
+        ],
+        "custom_field": null
+    }
+]
