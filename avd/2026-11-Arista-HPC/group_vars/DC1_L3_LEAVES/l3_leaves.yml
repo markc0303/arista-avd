@@ -6,7 +6,7 @@ l3leaf:
     loopback_ipv4_offset: 3
     vtep_loopback_ipv4_pool: 10.255.102.0/24
     uplink_switches: [ n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp03]
-    uplink_ipv4_pool: 10.216.1.0/22
+    uplink_ipv4_pool: 10.216.0.0/22
     mlag_peer_ipv4_pool: 10.255.252.0/24
     mlag_peer_l3_ipv4_pool: 10.255.251.0/24
     virtual_router_mac_address: 00:1c:73:00:00:aa
@@ -21,6 +21,8 @@ l3leaf:
     - group: DC1_L3_LEAFB-ML1 #7060-DX5-64S
       bgp_as: 65101
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4         
       nodes:
         - name: n3-ethf-lf01
           id: 1
@@ -39,9 +41,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]
 
-    - group: DC1_L3_LEAFB-ML2 #7060-DX5-64S
-      bgp_as: 65102
+    - group: DC1_L3_LEAFB-ML3 #7060-DX5-64S
+      bgp_as: 65103
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf03
           id: 3
@@ -60,9 +64,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]
 
-    - group: DC1_L3_LEAFB-ML3 #7060-DX5-64S
-      bgp_as: 65103
+    - group: DC1_L3_LEAFB-ML5 #7060-DX5-64S
+      bgp_as: 65105
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf05
           id: 5
@@ -81,9 +87,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]
 
-    - group: DC1_L3_LEAFB-ML4 #7060-DX5-64S
-      bgp_as: 65104
+    - group: DC1_L3_LEAFB-ML7 #7060-DX5-64S
+      bgp_as: 65107
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf07
           id: 7
@@ -102,9 +110,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]
 
-    - group: DC1_L3_LEAFB-ML5 #7060-DX5-64S
-      bgp_as: 65105
+    - group: DC1_L3_LEAFB-ML9 #7060-DX5-64S
+      bgp_as: 65109
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf09
           id: 9
@@ -123,9 +133,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]          
 
-    - group: DC1_L3_LEAFB-ML6 #7060-DX5-64S
-      bgp_as: 65106
+    - group: DC1_L3_LEAFB-ML11 #7060-DX5-64S
+      bgp_as: 65111
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf11
           id: 11
@@ -144,9 +156,11 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]                    
 
-    - group: DC1_L3_LEAFB-ML7 #7060-DX5-64S
-      bgp_as: 65107
+    - group: DC1_L3_LEAFB-ML13 #7060-DX5-64S
+      bgp_as: 65113
       platform: 7060DX5-64 
+      max_uplink_switches: 3
+      max_parallel_uplinks: 4          
       nodes:
         - name: n3-ethf-lf13
           id: 13
@@ -165,9 +179,12 @@ l3leaf:
           uplink_interfaces: [Ethernet51/1, Ethernet52/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet57/1, Ethernet58/1, Ethernet59/1, Ethernet60/1, Ethernet61/1, Ethernet62/1]
           mlag_interfaces: [Ethernet63-64/1]               
 
-    - group: DC1_L3_LEAFB-ML8 #7050SX3-48YC8C
-      bgp_as: 65108
-      platform: 7050X3 
+    - group: DC1_L3_LEAFB-ML15 #7050SX3-48YC8C
+      bgp_as: 65115
+      platform: 7050X3
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1     
       nodes:
         - name: n3-ethf-lf15
           id: 15
@@ -188,9 +205,12 @@ l3leaf:
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]               
 
-    - group: DC1_L3_LEAFB-ML9 #7050SX3-48YC8C
-      bgp_as: 65109
+    - group: DC1_L3_LEAFB-ML17 #7050SX3-48YC8C
+      bgp_as: 65117
       platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1    
       nodes:
         - name: n3-ethf-lf17
           id: 17
@@ -211,9 +231,12 @@ l3leaf:
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]              
 
-    - group: DC1_L3_LEAFB-ML10 #7050SX3-48YC8C
-      bgp_as: 65110
-      platform: 7050X3 
+    - group: DC1_L3_LEAFB-ML19 #7050SX3-48YC8C
+      bgp_as: 65119
+      platform: 7050X3
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1       
       nodes:
         - name: n3-ethf-lf19
           id: 19
@@ -234,9 +257,12 @@ l3leaf:
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]              
 
-    - group: DC1_L3_LEAFB-ML11 #7050SX3-48YC8C
-      bgp_as: 65111
+    - group: DC1_L3_LEAFB-ML21 #7050SX3-48YC8C
+      bgp_as: 65121
       platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
       nodes:
         - name: n3-ethf-lf21
           id: 21
@@ -257,9 +283,12 @@ l3leaf:
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]                 
 
-    - group: DC1_L3_LEAFB-ML12 #7050SX3-48YC8C
-      bgp_as: 65112
+    - group: DC1_L3_LEAFB-ML23 #7050SX3-48YC8C
+      bgp_as: 65123
       platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1     
       nodes:
         - name: n3-ethf-lf23
           id: 23
@@ -280,9 +309,12 @@ l3leaf:
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]                           
 
-    - group: DC1_L3_LEAFB-ML13 #7050SX3-48YC8C
-      bgp_as: 65113
-      platform: 7050X3 
+    - group: DC1_L3_LEAFB-ML25 #7050SX3-48YC8C
+      bgp_as: 65125
+      platform: 7050X3
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1       
       nodes:
         - name: n3-ethf-lf25
           id: 25
@@ -302,3 +334,289 @@ l3leaf:
           uplink_interfaces: [Ethernet54/1]
           uplink_interface_speed: "100g"
           mlag_interfaces: [Ethernet55-56/1]                                     
+
+    - group: DC1_L3_LEAFB-ML27 #7050SX3-48YC8C
+      bgp_as: 65127
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1       
+      nodes:
+        - name: n3-ethf-lf27
+          id: 27
+          mgmt_ip: 10.219.32.30/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet59/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf28
+          id: 28
+          mgmt_ip: 10.219.32.31/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet59/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML29 #7050SX3-48YC8C
+      bgp_as: 65129
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1     
+      nodes:
+        - name: n3-ethf-lf29
+          id: 29
+          mgmt_ip: 10.219.32.32/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet59/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf30
+          id: 30
+          mgmt_ip: 10.219.32.33/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet59/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML31 #7050SX3-48YC8C
+      bgp_as: 65131
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-ethf-lf31
+          id: 31
+          mgmt_ip: 10.219.32.34/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet59/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf32
+          id: 32
+          mgmt_ip: 10.219.32.35/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet59/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML33 #7050SX3-48YC8C
+      bgp_as: 65133
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-ethf-lf33
+          id: 33
+          mgmt_ip: 10.219.32.36/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet59/7]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf34
+          id: 34
+          mgmt_ip: 10.219.32.37/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet59/7]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML35 #7050SX3-48YC8C
+      bgp_as: 65135
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1       
+      nodes:
+        - name: n3-ethf-lf35
+          id: 35
+          mgmt_ip: 10.219.32.38/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet60/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf36
+          id: 36
+          mgmt_ip: 10.219.32.39/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet60/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]                                                      
+
+    - group: DC1_L3_LEAFB-ML37 #7050SX3-48YC8C
+      bgp_as: 65137
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1       
+      nodes:
+        - name: n3-ethf-lf37
+          id: 37
+          mgmt_ip: 10.219.32.40/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet63/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf38
+          id: 38
+          mgmt_ip: 10.219.32.41/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet63/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML39 #7050SX3-48YC8C
+      bgp_as: 65139
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-ethf-lf39
+          id: 39
+          mgmt_ip: 10.219.32.42/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet61/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf40
+          id: 40
+          mgmt_ip: 10.219.32.43/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet61/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML41 #7050SX3-48YC8C
+      bgp_as: 65141
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1     
+      nodes:
+        - name: n3-ethf-lf41
+          id: 41
+          mgmt_ip: 10.219.32.44/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet61/3, Ethernet61/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet53/1, Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf42
+          id: 42
+          mgmt_ip: 10.219.32.45/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet61/5, Ethernet61/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet53/1, Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]    
+
+    - group: DC1_L3_LEAFB-ML43 #7050SX3-48YC8C
+      bgp_as: 65143
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-ethf-lf43
+          id: 43
+          mgmt_ip: 10.219.32.46/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet61/7, Ethernet61/7]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet53/1, Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]
+        - name: n3-ethf-lf44
+          id: 44
+          mgmt_ip: 10.219.32.47/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet62/1, Ethernet62/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet53/1, Ethernet54/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet55-56/1]                                            
+
+    - group: DC1_L3_LEAFB-ML51 #7050CX3-32C
+      bgp_as: 65151
+      platform: 7050CX3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-eths-lf01
+          id: 45
+          mgmt_ip: 10.219.32.48/24
+          uplink_switches: [n3-ethf-sp01]
+          uplink_switch_interfaces: [Ethernet64/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet30/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet31-32/1]
+        - name: n3-eths-lf02
+          id: 46
+          mgmt_ip: 10.219.32.49/24
+          uplink_switches: [n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet64/1]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet30/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet31-32/1]    
+
+    - group: DC1_L3_LEAFB-ML61 #7050SX3-48YC8C
+      bgp_as: 65161
+      platform: 7050X3 
+      uplink_ipv4_pool: 10.216.2.0/24
+      max_uplink_switches: 2
+      max_parallel_uplinks: 1      
+      nodes:
+        - name: n3-ethf-br01
+          id: 47
+          mgmt_ip: 10.219.32.50/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet58/5, Ethernet58/5]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet31-32/1]
+        - name: n3-ethf-br02
+          id: 48
+          mgmt_ip: 10.219.32.51/24
+          uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
+          uplink_switch_interfaces: [Ethernet60/3, Ethernet60/3]
+          uplink_switch_interface_speed: "100g-2"
+          uplink_interfaces: [Ethernet51/1, Ethernet52/1]
+          uplink_interface_speed: "100g"
+          mlag_interfaces: [Ethernet31-32/1]                        

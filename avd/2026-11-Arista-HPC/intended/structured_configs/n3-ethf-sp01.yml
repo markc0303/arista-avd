@@ -684,7 +684,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.1.80/31
+  ip_address: 10.216.2.56/31
   metadata:
     peer: n3-ethf-lf15
     peer_interface: Ethernet54/1
@@ -696,7 +696,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.1.128/31
+  ip_address: 10.216.2.64/31
   metadata:
     peer: n3-ethf-lf17
     peer_interface: Ethernet54/1
@@ -708,7 +708,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.1.176/31
+  ip_address: 10.216.2.72/31
   metadata:
     peer: n3-ethf-lf19
     peer_interface: Ethernet54/1
@@ -720,7 +720,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.1.224/31
+  ip_address: 10.216.2.80/31
   metadata:
     peer: n3-ethf-lf21
     peer_interface: Ethernet54/1
@@ -732,7 +732,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.2.16/31
+  ip_address: 10.216.2.88/31
   metadata:
     peer: n3-ethf-lf23
     peer_interface: Ethernet54/1
@@ -744,10 +744,178 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g-2
   mtu: 9214
-  ip_address: 10.216.2.64/31
+  ip_address: 10.216.2.96/31
   metadata:
     peer: n3-ethf-lf25
     peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet58/5
+  description: P2P_n3-ethf-br01_Ethernet51/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.184/31
+  metadata:
+    peer: n3-ethf-br01
+    peer_interface: Ethernet51/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet59/1
+  description: P2P_n3-ethf-lf27_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.104/31
+  metadata:
+    peer: n3-ethf-lf27
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet59/3
+  description: P2P_n3-ethf-lf29_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.112/31
+  metadata:
+    peer: n3-ethf-lf29
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet59/5
+  description: P2P_n3-ethf-lf31_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.120/31
+  metadata:
+    peer: n3-ethf-lf31
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet59/7
+  description: P2P_n3-ethf-lf33_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.128/31
+  metadata:
+    peer: n3-ethf-lf33
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet60/1
+  description: P2P_n3-ethf-lf35_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.136/31
+  metadata:
+    peer: n3-ethf-lf35
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet60/3
+  description: P2P_n3-ethf-br02_Ethernet51/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.188/31
+  metadata:
+    peer: n3-ethf-br02
+    peer_interface: Ethernet51/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet61/1
+  description: P2P_n3-ethf-lf39_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.152/31
+  metadata:
+    peer: n3-ethf-lf39
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet61/3
+  description: P2P_n3-ethf-lf41_Ethernet53/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.160/31
+  metadata:
+    peer: n3-ethf-lf41
+    peer_interface: Ethernet53/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet61/5
+  description: P2P_n3-ethf-lf42_Ethernet53/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.164/31
+  metadata:
+    peer: n3-ethf-lf42
+    peer_interface: Ethernet53/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet61/7
+  description: P2P_n3-ethf-lf43_Ethernet53/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.168/31
+  metadata:
+    peer: n3-ethf-lf43
+    peer_interface: Ethernet53/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet62/1
+  description: P2P_n3-ethf-lf44_Ethernet53/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.172/31
+  metadata:
+    peer: n3-ethf-lf44
+    peer_interface: Ethernet53/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet63/1
+  description: P2P_n3-ethf-lf37_Ethernet54/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.144/31
+  metadata:
+    peer: n3-ethf-lf37
+    peer_interface: Ethernet54/1
+    peer_type: l3leaf
+  switchport:
+    enabled: false
+- name: Ethernet64/1
+  description: P2P_n3-eths-lf01_Ethernet30/1
+  shutdown: false
+  speed: 100g-2
+  mtu: 9214
+  ip_address: 10.216.2.176/31
+  metadata:
+    peer: n3-eths-lf01
+    peer_interface: Ethernet30/1
     peer_type: l3leaf
   switchport:
     enabled: false
@@ -892,328 +1060,424 @@ router_bgp:
     description: n3-ethf-lf02_Ethernet54/1
   - ip_address: 10.216.0.49
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf03
     description: n3-ethf-lf03_Ethernet51/1
   - ip_address: 10.216.0.51
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf03
     description: n3-ethf-lf03_Ethernet52/1
   - ip_address: 10.216.0.53
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf03
     description: n3-ethf-lf03_Ethernet53/1
   - ip_address: 10.216.0.55
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf03
     description: n3-ethf-lf03_Ethernet54/1
   - ip_address: 10.216.0.73
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf04
     description: n3-ethf-lf04_Ethernet51/1
   - ip_address: 10.216.0.75
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf04
     description: n3-ethf-lf04_Ethernet52/1
   - ip_address: 10.216.0.77
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf04
     description: n3-ethf-lf04_Ethernet53/1
   - ip_address: 10.216.0.79
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf04
     description: n3-ethf-lf04_Ethernet54/1
   - ip_address: 10.216.0.97
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf05
     description: n3-ethf-lf05_Ethernet51/1
   - ip_address: 10.216.0.99
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf05
     description: n3-ethf-lf05_Ethernet52/1
   - ip_address: 10.216.0.101
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf05
     description: n3-ethf-lf05_Ethernet53/1
   - ip_address: 10.216.0.103
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf05
     description: n3-ethf-lf05_Ethernet54/1
   - ip_address: 10.216.0.121
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf06
     description: n3-ethf-lf06_Ethernet51/1
   - ip_address: 10.216.0.123
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf06
     description: n3-ethf-lf06_Ethernet52/1
   - ip_address: 10.216.0.125
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf06
     description: n3-ethf-lf06_Ethernet53/1
   - ip_address: 10.216.0.127
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf06
     description: n3-ethf-lf06_Ethernet54/1
   - ip_address: 10.216.0.145
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf07
     description: n3-ethf-lf07_Ethernet51/1
   - ip_address: 10.216.0.147
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf07
     description: n3-ethf-lf07_Ethernet52/1
   - ip_address: 10.216.0.149
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf07
     description: n3-ethf-lf07_Ethernet53/1
   - ip_address: 10.216.0.151
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf07
     description: n3-ethf-lf07_Ethernet54/1
   - ip_address: 10.216.0.169
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf08
     description: n3-ethf-lf08_Ethernet51/1
   - ip_address: 10.216.0.171
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf08
     description: n3-ethf-lf08_Ethernet52/1
   - ip_address: 10.216.0.173
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf08
     description: n3-ethf-lf08_Ethernet53/1
   - ip_address: 10.216.0.175
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf08
     description: n3-ethf-lf08_Ethernet54/1
   - ip_address: 10.216.0.193
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf09
     description: n3-ethf-lf09_Ethernet51/1
   - ip_address: 10.216.0.195
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf09
     description: n3-ethf-lf09_Ethernet52/1
   - ip_address: 10.216.0.197
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf09
     description: n3-ethf-lf09_Ethernet53/1
   - ip_address: 10.216.0.199
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf09
     description: n3-ethf-lf09_Ethernet54/1
   - ip_address: 10.216.0.217
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf10
     description: n3-ethf-lf10_Ethernet51/1
   - ip_address: 10.216.0.219
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf10
     description: n3-ethf-lf10_Ethernet52/1
   - ip_address: 10.216.0.221
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf10
     description: n3-ethf-lf10_Ethernet53/1
   - ip_address: 10.216.0.223
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf10
     description: n3-ethf-lf10_Ethernet54/1
   - ip_address: 10.216.0.241
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf11
     description: n3-ethf-lf11_Ethernet51/1
   - ip_address: 10.216.0.243
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf11
     description: n3-ethf-lf11_Ethernet52/1
   - ip_address: 10.216.0.245
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf11
     description: n3-ethf-lf11_Ethernet53/1
   - ip_address: 10.216.0.247
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf11
     description: n3-ethf-lf11_Ethernet54/1
   - ip_address: 10.216.1.9
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf12
     description: n3-ethf-lf12_Ethernet51/1
   - ip_address: 10.216.1.11
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf12
     description: n3-ethf-lf12_Ethernet52/1
   - ip_address: 10.216.1.13
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf12
     description: n3-ethf-lf12_Ethernet53/1
   - ip_address: 10.216.1.15
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf12
     description: n3-ethf-lf12_Ethernet54/1
   - ip_address: 10.216.1.33
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf13
     description: n3-ethf-lf13_Ethernet51/1
   - ip_address: 10.216.1.35
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf13
     description: n3-ethf-lf13_Ethernet52/1
   - ip_address: 10.216.1.37
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf13
     description: n3-ethf-lf13_Ethernet53/1
   - ip_address: 10.216.1.39
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf13
     description: n3-ethf-lf13_Ethernet54/1
   - ip_address: 10.216.1.57
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf14
     description: n3-ethf-lf14_Ethernet51/1
   - ip_address: 10.216.1.59
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf14
     description: n3-ethf-lf14_Ethernet52/1
   - ip_address: 10.216.1.61
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf14
     description: n3-ethf-lf14_Ethernet53/1
   - ip_address: 10.216.1.63
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf14
     description: n3-ethf-lf14_Ethernet54/1
-  - ip_address: 10.216.1.81
+  - ip_address: 10.216.2.57
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65108'
+    remote_as: '65115'
     metadata:
       peer: n3-ethf-lf15
     description: n3-ethf-lf15_Ethernet54/1
-  - ip_address: 10.216.1.129
+  - ip_address: 10.216.2.65
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65109'
+    remote_as: '65117'
     metadata:
       peer: n3-ethf-lf17
     description: n3-ethf-lf17_Ethernet54/1
-  - ip_address: 10.216.1.177
+  - ip_address: 10.216.2.73
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65110'
+    remote_as: '65119'
     metadata:
       peer: n3-ethf-lf19
     description: n3-ethf-lf19_Ethernet54/1
-  - ip_address: 10.216.1.225
+  - ip_address: 10.216.2.81
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65111'
+    remote_as: '65121'
     metadata:
       peer: n3-ethf-lf21
     description: n3-ethf-lf21_Ethernet54/1
-  - ip_address: 10.216.2.17
+  - ip_address: 10.216.2.89
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65112'
+    remote_as: '65123'
     metadata:
       peer: n3-ethf-lf23
     description: n3-ethf-lf23_Ethernet54/1
-  - ip_address: 10.216.2.65
+  - ip_address: 10.216.2.97
     peer_group: IPv4-UNDERLAY-PEERS
-    remote_as: '65113'
+    remote_as: '65125'
     metadata:
       peer: n3-ethf-lf25
     description: n3-ethf-lf25_Ethernet54/1
+  - ip_address: 10.216.2.185
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65161'
+    metadata:
+      peer: n3-ethf-br01
+    description: n3-ethf-br01_Ethernet51/1
+  - ip_address: 10.216.2.105
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65127'
+    metadata:
+      peer: n3-ethf-lf27
+    description: n3-ethf-lf27_Ethernet54/1
+  - ip_address: 10.216.2.113
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65129'
+    metadata:
+      peer: n3-ethf-lf29
+    description: n3-ethf-lf29_Ethernet54/1
+  - ip_address: 10.216.2.121
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65131'
+    metadata:
+      peer: n3-ethf-lf31
+    description: n3-ethf-lf31_Ethernet54/1
+  - ip_address: 10.216.2.129
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65133'
+    metadata:
+      peer: n3-ethf-lf33
+    description: n3-ethf-lf33_Ethernet54/1
+  - ip_address: 10.216.2.137
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65135'
+    metadata:
+      peer: n3-ethf-lf35
+    description: n3-ethf-lf35_Ethernet54/1
+  - ip_address: 10.216.2.189
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65161'
+    metadata:
+      peer: n3-ethf-br02
+    description: n3-ethf-br02_Ethernet51/1
+  - ip_address: 10.216.2.153
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65139'
+    metadata:
+      peer: n3-ethf-lf39
+    description: n3-ethf-lf39_Ethernet54/1
+  - ip_address: 10.216.2.161
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65141'
+    metadata:
+      peer: n3-ethf-lf41
+    description: n3-ethf-lf41_Ethernet53/1
+  - ip_address: 10.216.2.165
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65141'
+    metadata:
+      peer: n3-ethf-lf42
+    description: n3-ethf-lf42_Ethernet53/1
+  - ip_address: 10.216.2.169
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65143'
+    metadata:
+      peer: n3-ethf-lf43
+    description: n3-ethf-lf43_Ethernet53/1
+  - ip_address: 10.216.2.173
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65143'
+    metadata:
+      peer: n3-ethf-lf44
+    description: n3-ethf-lf44_Ethernet53/1
+  - ip_address: 10.216.2.145
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65137'
+    metadata:
+      peer: n3-ethf-lf37
+    description: n3-ethf-lf37_Ethernet54/1
+  - ip_address: 10.216.2.177
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65151'
+    metadata:
+      peer: n3-eths-lf01
+    description: n3-eths-lf01_Ethernet30/1
+  - ip_address: 10.216.254.50
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65161'
+    metadata:
+      peer: n3-ethf-br01
+    description: n3-ethf-br01_Loopback0
+  - ip_address: 10.216.254.51
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65161'
+    metadata:
+      peer: n3-ethf-br02
+    description: n3-ethf-br02_Loopback0
   - ip_address: 10.216.254.4
     peer_group: EVPN-OVERLAY-PEERS
     remote_as: '65101'
@@ -1228,112 +1492,184 @@ router_bgp:
     description: n3-ethf-lf02_Loopback0
   - ip_address: 10.216.254.6
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf03
     description: n3-ethf-lf03_Loopback0
   - ip_address: 10.216.254.7
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65102'
+    remote_as: '65103'
     metadata:
       peer: n3-ethf-lf04
     description: n3-ethf-lf04_Loopback0
   - ip_address: 10.216.254.8
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf05
     description: n3-ethf-lf05_Loopback0
   - ip_address: 10.216.254.9
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65103'
+    remote_as: '65105'
     metadata:
       peer: n3-ethf-lf06
     description: n3-ethf-lf06_Loopback0
   - ip_address: 10.216.254.10
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf07
     description: n3-ethf-lf07_Loopback0
   - ip_address: 10.216.254.11
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65104'
+    remote_as: '65107'
     metadata:
       peer: n3-ethf-lf08
     description: n3-ethf-lf08_Loopback0
   - ip_address: 10.216.254.12
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf09
     description: n3-ethf-lf09_Loopback0
   - ip_address: 10.216.254.13
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65105'
+    remote_as: '65109'
     metadata:
       peer: n3-ethf-lf10
     description: n3-ethf-lf10_Loopback0
   - ip_address: 10.216.254.14
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf11
     description: n3-ethf-lf11_Loopback0
   - ip_address: 10.216.254.15
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65106'
+    remote_as: '65111'
     metadata:
       peer: n3-ethf-lf12
     description: n3-ethf-lf12_Loopback0
   - ip_address: 10.216.254.16
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf13
     description: n3-ethf-lf13_Loopback0
   - ip_address: 10.216.254.17
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65107'
+    remote_as: '65113'
     metadata:
       peer: n3-ethf-lf14
     description: n3-ethf-lf14_Loopback0
   - ip_address: 10.216.254.18
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65108'
+    remote_as: '65115'
     metadata:
       peer: n3-ethf-lf15
     description: n3-ethf-lf15_Loopback0
   - ip_address: 10.216.254.20
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65109'
+    remote_as: '65117'
     metadata:
       peer: n3-ethf-lf17
     description: n3-ethf-lf17_Loopback0
   - ip_address: 10.216.254.22
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65110'
+    remote_as: '65119'
     metadata:
       peer: n3-ethf-lf19
     description: n3-ethf-lf19_Loopback0
   - ip_address: 10.216.254.24
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65111'
+    remote_as: '65121'
     metadata:
       peer: n3-ethf-lf21
     description: n3-ethf-lf21_Loopback0
   - ip_address: 10.216.254.26
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65112'
+    remote_as: '65123'
     metadata:
       peer: n3-ethf-lf23
     description: n3-ethf-lf23_Loopback0
   - ip_address: 10.216.254.28
     peer_group: EVPN-OVERLAY-PEERS
-    remote_as: '65113'
+    remote_as: '65125'
     metadata:
       peer: n3-ethf-lf25
     description: n3-ethf-lf25_Loopback0
+  - ip_address: 10.216.254.30
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65127'
+    metadata:
+      peer: n3-ethf-lf27
+    description: n3-ethf-lf27_Loopback0
+  - ip_address: 10.216.254.32
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65129'
+    metadata:
+      peer: n3-ethf-lf29
+    description: n3-ethf-lf29_Loopback0
+  - ip_address: 10.216.254.34
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65131'
+    metadata:
+      peer: n3-ethf-lf31
+    description: n3-ethf-lf31_Loopback0
+  - ip_address: 10.216.254.36
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65133'
+    metadata:
+      peer: n3-ethf-lf33
+    description: n3-ethf-lf33_Loopback0
+  - ip_address: 10.216.254.38
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65135'
+    metadata:
+      peer: n3-ethf-lf35
+    description: n3-ethf-lf35_Loopback0
+  - ip_address: 10.216.254.40
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65137'
+    metadata:
+      peer: n3-ethf-lf37
+    description: n3-ethf-lf37_Loopback0
+  - ip_address: 10.216.254.42
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65139'
+    metadata:
+      peer: n3-ethf-lf39
+    description: n3-ethf-lf39_Loopback0
+  - ip_address: 10.216.254.44
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65141'
+    metadata:
+      peer: n3-ethf-lf41
+    description: n3-ethf-lf41_Loopback0
+  - ip_address: 10.216.254.45
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65141'
+    metadata:
+      peer: n3-ethf-lf42
+    description: n3-ethf-lf42_Loopback0
+  - ip_address: 10.216.254.46
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65143'
+    metadata:
+      peer: n3-ethf-lf43
+    description: n3-ethf-lf43_Loopback0
+  - ip_address: 10.216.254.47
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65143'
+    metadata:
+      peer: n3-ethf-lf44
+    description: n3-ethf-lf44_Loopback0
+  - ip_address: 10.216.254.48
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65151'
+    metadata:
+      peer: n3-eths-lf01
+    description: n3-eths-lf01_Loopback0
   redistribute:
     connected:
       enabled: true

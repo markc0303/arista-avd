@@ -17,6 +17,8 @@
 
 | POD | Type | Node | Management IP | Platform | Provisioned in CloudVision | Serial Number |
 | --- | ---- | ---- | ------------- | -------- | -------------------------- | ------------- |
+| FABRIC | l3leaf | n3-ethf-br01 | 10.219.32.50/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-br02 | 10.219.32.51/24 | 7050X3 | Provisioned | - |
 | FABRIC | l3leaf | n3-ethf-lf01 | 10.219.32.4/24 | 7060DX5-64 | Provisioned | - |
 | FABRIC | l3leaf | n3-ethf-lf02 | 10.219.32.5/24 | 7060DX5-64 | Provisioned | - |
 | FABRIC | l3leaf | n3-ethf-lf03 | 10.219.32.6/24 | 7060DX5-64 | Provisioned | - |
@@ -43,9 +45,29 @@
 | FABRIC | l3leaf | n3-ethf-lf24 | 10.219.32.27/24 | 7050X3 | Provisioned | - |
 | FABRIC | l3leaf | n3-ethf-lf25 | 10.219.32.28/24 | 7050X3 | Provisioned | - |
 | FABRIC | l3leaf | n3-ethf-lf26 | 10.219.32.29/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf27 | 10.219.32.30/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf28 | 10.219.32.31/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf29 | 10.219.32.32/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf30 | 10.219.32.33/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf31 | 10.219.32.34/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf32 | 10.219.32.35/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf33 | 10.219.32.36/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf34 | 10.219.32.37/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf35 | 10.219.32.38/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf36 | 10.219.32.39/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf37 | 10.219.32.40/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf38 | 10.219.32.41/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf39 | 10.219.32.42/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf40 | 10.219.32.43/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf41 | 10.219.32.44/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf42 | 10.219.32.45/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf43 | 10.219.32.46/24 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf44 | 10.219.32.47/24 | 7050X3 | Provisioned | - |
 | FABRIC | spine | n3-ethf-sp01 | 10.219.32.1/24 | 7060DX5-64 | Provisioned | - |
 | FABRIC | spine | n3-ethf-sp02 | 10.219.32.2/24 | 7060DX5-64 | Provisioned | - |
 | FABRIC | spine | n3-ethf-sp03 | 10.219.32.3/24 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-eths-lf01 | 10.219.32.48/24 | 7050CX3 | Provisioned | - |
+| FABRIC | l3leaf | n3-eths-lf02 | 10.219.32.49/24 | 7050CX3 | Provisioned | - |
 
 > Provision status is based on Ansible inventory declaration and do not represent real status from CloudVision.
 
@@ -58,6 +80,12 @@
 
 | Type | Node | Node Interface | Peer Type | Peer Node | Peer Interface |
 | ---- | ---- | -------------- | --------- | --------- | -------------- |
+| l3leaf | n3-ethf-br01 | Ethernet31/1 | mlag_peer | n3-ethf-br02 | Ethernet31/1 |
+| l3leaf | n3-ethf-br01 | Ethernet32/1 | mlag_peer | n3-ethf-br02 | Ethernet32/1 |
+| l3leaf | n3-ethf-br01 | Ethernet51/1 | spine | n3-ethf-sp01 | Ethernet58/5 |
+| l3leaf | n3-ethf-br01 | Ethernet52/1 | spine | n3-ethf-sp02 | Ethernet58/5 |
+| l3leaf | n3-ethf-br02 | Ethernet51/1 | spine | n3-ethf-sp01 | Ethernet60/3 |
+| l3leaf | n3-ethf-br02 | Ethernet52/1 | spine | n3-ethf-sp02 | Ethernet60/3 |
 | l3leaf | n3-ethf-lf01 | Ethernet51/1 | spine | n3-ethf-sp01 | Ethernet1/1 |
 | l3leaf | n3-ethf-lf01 | Ethernet52/1 | spine | n3-ethf-sp01 | Ethernet2/1 |
 | l3leaf | n3-ethf-lf01 | Ethernet53/1 | spine | n3-ethf-sp01 | Ethernet3/1 |
@@ -264,6 +292,50 @@
 | l3leaf | n3-ethf-lf25 | Ethernet55/1 | mlag_peer | n3-ethf-lf26 | Ethernet55/1 |
 | l3leaf | n3-ethf-lf25 | Ethernet56/1 | mlag_peer | n3-ethf-lf26 | Ethernet56/1 |
 | l3leaf | n3-ethf-lf26 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet58/3 |
+| l3leaf | n3-ethf-lf27 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet59/1 |
+| l3leaf | n3-ethf-lf27 | Ethernet55/1 | mlag_peer | n3-ethf-lf28 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf27 | Ethernet56/1 | mlag_peer | n3-ethf-lf28 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf28 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet59/1 |
+| l3leaf | n3-ethf-lf29 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet59/3 |
+| l3leaf | n3-ethf-lf29 | Ethernet55/1 | mlag_peer | n3-ethf-lf30 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf29 | Ethernet56/1 | mlag_peer | n3-ethf-lf30 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf30 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet59/3 |
+| l3leaf | n3-ethf-lf31 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet59/5 |
+| l3leaf | n3-ethf-lf31 | Ethernet55/1 | mlag_peer | n3-ethf-lf32 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf31 | Ethernet56/1 | mlag_peer | n3-ethf-lf32 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf32 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet59/5 |
+| l3leaf | n3-ethf-lf33 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet59/7 |
+| l3leaf | n3-ethf-lf33 | Ethernet55/1 | mlag_peer | n3-ethf-lf34 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf33 | Ethernet56/1 | mlag_peer | n3-ethf-lf34 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf34 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet59/7 |
+| l3leaf | n3-ethf-lf35 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet60/1 |
+| l3leaf | n3-ethf-lf35 | Ethernet55/1 | mlag_peer | n3-ethf-lf36 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf35 | Ethernet56/1 | mlag_peer | n3-ethf-lf36 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf36 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet60/1 |
+| l3leaf | n3-ethf-lf37 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet63/1 |
+| l3leaf | n3-ethf-lf37 | Ethernet55/1 | mlag_peer | n3-ethf-lf38 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf37 | Ethernet56/1 | mlag_peer | n3-ethf-lf38 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf38 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet63/1 |
+| l3leaf | n3-ethf-lf39 | Ethernet54/1 | spine | n3-ethf-sp01 | Ethernet61/1 |
+| l3leaf | n3-ethf-lf39 | Ethernet55/1 | mlag_peer | n3-ethf-lf40 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf39 | Ethernet56/1 | mlag_peer | n3-ethf-lf40 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf40 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet61/1 |
+| l3leaf | n3-ethf-lf41 | Ethernet53/1 | spine | n3-ethf-sp01 | Ethernet61/3 |
+| l3leaf | n3-ethf-lf41 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet61/3 |
+| l3leaf | n3-ethf-lf41 | Ethernet55/1 | mlag_peer | n3-ethf-lf42 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf41 | Ethernet56/1 | mlag_peer | n3-ethf-lf42 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf42 | Ethernet53/1 | spine | n3-ethf-sp01 | Ethernet61/5 |
+| l3leaf | n3-ethf-lf42 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet61/5 |
+| l3leaf | n3-ethf-lf43 | Ethernet53/1 | spine | n3-ethf-sp01 | Ethernet61/7 |
+| l3leaf | n3-ethf-lf43 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet61/7 |
+| l3leaf | n3-ethf-lf43 | Ethernet55/1 | mlag_peer | n3-ethf-lf44 | Ethernet55/1 |
+| l3leaf | n3-ethf-lf43 | Ethernet56/1 | mlag_peer | n3-ethf-lf44 | Ethernet56/1 |
+| l3leaf | n3-ethf-lf44 | Ethernet53/1 | spine | n3-ethf-sp01 | Ethernet62/1 |
+| l3leaf | n3-ethf-lf44 | Ethernet54/1 | spine | n3-ethf-sp02 | Ethernet62/1 |
+| spine | n3-ethf-sp01 | Ethernet64/1 | l3leaf | n3-eths-lf01 | Ethernet30/1 |
+| spine | n3-ethf-sp02 | Ethernet64/1 | l3leaf | n3-eths-lf02 | Ethernet30/1 |
+| l3leaf | n3-eths-lf01 | Ethernet31/1 | mlag_peer | n3-eths-lf02 | Ethernet31/1 |
+| l3leaf | n3-eths-lf01 | Ethernet32/1 | mlag_peer | n3-eths-lf02 | Ethernet32/1 |
 
 ## Fabric IP Allocation
 
@@ -271,12 +343,17 @@
 
 | Uplink IPv4 Pool | Available Addresses | Assigned addresses | Assigned Address % |
 | ---------------- | ------------------- | ------------------ | ------------------ |
-| 10.216.0.0/22 | 1024 | 360 | 35.16 % |
+| 10.216.0.0/22 | 1024 | 416 | 40.63 % |
+| 10.216.2.0/24 | 256 | 80 | 31.25 % |
 
 ### Point-To-Point Links Node Allocation
 
 | Node | Node Interface | Node IP Address | Peer Node | Peer Interface | Peer IP Address |
 | ---- | -------------- | --------------- | --------- | -------------- | --------------- |
+| n3-ethf-br01 | Ethernet51/1 | 10.216.2.185/31 | n3-ethf-sp01 | Ethernet58/5 | 10.216.2.184/31 |
+| n3-ethf-br01 | Ethernet52/1 | 10.216.2.187/31 | n3-ethf-sp02 | Ethernet58/5 | 10.216.2.186/31 |
+| n3-ethf-br02 | Ethernet51/1 | 10.216.2.189/31 | n3-ethf-sp01 | Ethernet60/3 | 10.216.2.188/31 |
+| n3-ethf-br02 | Ethernet52/1 | 10.216.2.191/31 | n3-ethf-sp02 | Ethernet60/3 | 10.216.2.190/31 |
 | n3-ethf-lf01 | Ethernet51/1 | 10.216.0.1/31 | n3-ethf-sp01 | Ethernet1/1 | 10.216.0.0/31 |
 | n3-ethf-lf01 | Ethernet52/1 | 10.216.0.3/31 | n3-ethf-sp01 | Ethernet2/1 | 10.216.0.2/31 |
 | n3-ethf-lf01 | Ethernet53/1 | 10.216.0.5/31 | n3-ethf-sp01 | Ethernet3/1 | 10.216.0.4/31 |
@@ -445,29 +522,55 @@
 | n3-ethf-lf14 | Ethernet60/1 | 10.216.1.75/31 | n3-ethf-sp03 | Ethernet54/1 | 10.216.1.74/31 |
 | n3-ethf-lf14 | Ethernet61/1 | 10.216.1.77/31 | n3-ethf-sp03 | Ethernet55/1 | 10.216.1.76/31 |
 | n3-ethf-lf14 | Ethernet62/1 | 10.216.1.79/31 | n3-ethf-sp03 | Ethernet56/1 | 10.216.1.78/31 |
-| n3-ethf-lf15 | Ethernet54/1 | 10.216.1.81/31 | n3-ethf-sp01 | Ethernet57/1 | 10.216.1.80/31 |
-| n3-ethf-lf16 | Ethernet54/1 | 10.216.1.105/31 | n3-ethf-sp02 | Ethernet57/1 | 10.216.1.104/31 |
-| n3-ethf-lf17 | Ethernet54/1 | 10.216.1.129/31 | n3-ethf-sp01 | Ethernet57/3 | 10.216.1.128/31 |
-| n3-ethf-lf18 | Ethernet54/1 | 10.216.1.153/31 | n3-ethf-sp02 | Ethernet57/3 | 10.216.1.152/31 |
-| n3-ethf-lf19 | Ethernet54/1 | 10.216.1.177/31 | n3-ethf-sp01 | Ethernet57/5 | 10.216.1.176/31 |
-| n3-ethf-lf20 | Ethernet54/1 | 10.216.1.201/31 | n3-ethf-sp02 | Ethernet57/5 | 10.216.1.200/31 |
-| n3-ethf-lf21 | Ethernet54/1 | 10.216.1.225/31 | n3-ethf-sp01 | Ethernet57/7 | 10.216.1.224/31 |
-| n3-ethf-lf22 | Ethernet54/1 | 10.216.1.249/31 | n3-ethf-sp02 | Ethernet57/7 | 10.216.1.248/31 |
-| n3-ethf-lf23 | Ethernet54/1 | 10.216.2.17/31 | n3-ethf-sp01 | Ethernet58/1 | 10.216.2.16/31 |
-| n3-ethf-lf24 | Ethernet54/1 | 10.216.2.41/31 | n3-ethf-sp02 | Ethernet58/1 | 10.216.2.40/31 |
-| n3-ethf-lf25 | Ethernet54/1 | 10.216.2.65/31 | n3-ethf-sp01 | Ethernet58/3 | 10.216.2.64/31 |
-| n3-ethf-lf26 | Ethernet54/1 | 10.216.2.89/31 | n3-ethf-sp02 | Ethernet58/3 | 10.216.2.88/31 |
+| n3-ethf-lf15 | Ethernet54/1 | 10.216.2.57/31 | n3-ethf-sp01 | Ethernet57/1 | 10.216.2.56/31 |
+| n3-ethf-lf16 | Ethernet54/1 | 10.216.2.61/31 | n3-ethf-sp02 | Ethernet57/1 | 10.216.2.60/31 |
+| n3-ethf-lf17 | Ethernet54/1 | 10.216.2.65/31 | n3-ethf-sp01 | Ethernet57/3 | 10.216.2.64/31 |
+| n3-ethf-lf18 | Ethernet54/1 | 10.216.2.69/31 | n3-ethf-sp02 | Ethernet57/3 | 10.216.2.68/31 |
+| n3-ethf-lf19 | Ethernet54/1 | 10.216.2.73/31 | n3-ethf-sp01 | Ethernet57/5 | 10.216.2.72/31 |
+| n3-ethf-lf20 | Ethernet54/1 | 10.216.2.77/31 | n3-ethf-sp02 | Ethernet57/5 | 10.216.2.76/31 |
+| n3-ethf-lf21 | Ethernet54/1 | 10.216.2.81/31 | n3-ethf-sp01 | Ethernet57/7 | 10.216.2.80/31 |
+| n3-ethf-lf22 | Ethernet54/1 | 10.216.2.85/31 | n3-ethf-sp02 | Ethernet57/7 | 10.216.2.84/31 |
+| n3-ethf-lf23 | Ethernet54/1 | 10.216.2.89/31 | n3-ethf-sp01 | Ethernet58/1 | 10.216.2.88/31 |
+| n3-ethf-lf24 | Ethernet54/1 | 10.216.2.93/31 | n3-ethf-sp02 | Ethernet58/1 | 10.216.2.92/31 |
+| n3-ethf-lf25 | Ethernet54/1 | 10.216.2.97/31 | n3-ethf-sp01 | Ethernet58/3 | 10.216.2.96/31 |
+| n3-ethf-lf26 | Ethernet54/1 | 10.216.2.101/31 | n3-ethf-sp02 | Ethernet58/3 | 10.216.2.100/31 |
+| n3-ethf-lf27 | Ethernet54/1 | 10.216.2.105/31 | n3-ethf-sp01 | Ethernet59/1 | 10.216.2.104/31 |
+| n3-ethf-lf28 | Ethernet54/1 | 10.216.2.109/31 | n3-ethf-sp02 | Ethernet59/1 | 10.216.2.108/31 |
+| n3-ethf-lf29 | Ethernet54/1 | 10.216.2.113/31 | n3-ethf-sp01 | Ethernet59/3 | 10.216.2.112/31 |
+| n3-ethf-lf30 | Ethernet54/1 | 10.216.2.117/31 | n3-ethf-sp02 | Ethernet59/3 | 10.216.2.116/31 |
+| n3-ethf-lf31 | Ethernet54/1 | 10.216.2.121/31 | n3-ethf-sp01 | Ethernet59/5 | 10.216.2.120/31 |
+| n3-ethf-lf32 | Ethernet54/1 | 10.216.2.125/31 | n3-ethf-sp02 | Ethernet59/5 | 10.216.2.124/31 |
+| n3-ethf-lf33 | Ethernet54/1 | 10.216.2.129/31 | n3-ethf-sp01 | Ethernet59/7 | 10.216.2.128/31 |
+| n3-ethf-lf34 | Ethernet54/1 | 10.216.2.133/31 | n3-ethf-sp02 | Ethernet59/7 | 10.216.2.132/31 |
+| n3-ethf-lf35 | Ethernet54/1 | 10.216.2.137/31 | n3-ethf-sp01 | Ethernet60/1 | 10.216.2.136/31 |
+| n3-ethf-lf36 | Ethernet54/1 | 10.216.2.141/31 | n3-ethf-sp02 | Ethernet60/1 | 10.216.2.140/31 |
+| n3-ethf-lf37 | Ethernet54/1 | 10.216.2.145/31 | n3-ethf-sp01 | Ethernet63/1 | 10.216.2.144/31 |
+| n3-ethf-lf38 | Ethernet54/1 | 10.216.2.149/31 | n3-ethf-sp02 | Ethernet63/1 | 10.216.2.148/31 |
+| n3-ethf-lf39 | Ethernet54/1 | 10.216.2.153/31 | n3-ethf-sp01 | Ethernet61/1 | 10.216.2.152/31 |
+| n3-ethf-lf40 | Ethernet54/1 | 10.216.2.157/31 | n3-ethf-sp02 | Ethernet61/1 | 10.216.2.156/31 |
+| n3-ethf-lf41 | Ethernet53/1 | 10.216.2.161/31 | n3-ethf-sp01 | Ethernet61/3 | 10.216.2.160/31 |
+| n3-ethf-lf41 | Ethernet54/1 | 10.216.2.163/31 | n3-ethf-sp02 | Ethernet61/3 | 10.216.2.162/31 |
+| n3-ethf-lf42 | Ethernet53/1 | 10.216.2.165/31 | n3-ethf-sp01 | Ethernet61/5 | 10.216.2.164/31 |
+| n3-ethf-lf42 | Ethernet54/1 | 10.216.2.167/31 | n3-ethf-sp02 | Ethernet61/5 | 10.216.2.166/31 |
+| n3-ethf-lf43 | Ethernet53/1 | 10.216.2.169/31 | n3-ethf-sp01 | Ethernet61/7 | 10.216.2.168/31 |
+| n3-ethf-lf43 | Ethernet54/1 | 10.216.2.171/31 | n3-ethf-sp02 | Ethernet61/7 | 10.216.2.170/31 |
+| n3-ethf-lf44 | Ethernet53/1 | 10.216.2.173/31 | n3-ethf-sp01 | Ethernet62/1 | 10.216.2.172/31 |
+| n3-ethf-lf44 | Ethernet54/1 | 10.216.2.175/31 | n3-ethf-sp02 | Ethernet62/1 | 10.216.2.174/31 |
+| n3-ethf-sp01 | Ethernet64/1 | 10.216.2.176/31 | n3-eths-lf01 | Ethernet30/1 | 10.216.2.177/31 |
+| n3-ethf-sp02 | Ethernet64/1 | 10.216.2.180/31 | n3-eths-lf02 | Ethernet30/1 | 10.216.2.181/31 |
 
 ### Loopback Interfaces (BGP EVPN Peering)
 
 | Loopback Pool | Available Addresses | Assigned addresses | Assigned Address % |
 | ------------- | ------------------- | ------------------ | ------------------ |
-| 10.216.254.0/24 | 256 | 29 | 11.33 % |
+| 10.216.254.0/24 | 256 | 51 | 19.93 % |
 
 ### Loopback0 Interfaces Node Allocation
 
 | POD | Node | Loopback0 |
 | --- | ---- | --------- |
+| FABRIC | n3-ethf-br01 | 10.216.254.50/32 |
+| FABRIC | n3-ethf-br02 | 10.216.254.51/32 |
 | FABRIC | n3-ethf-lf01 | 10.216.254.4/32 |
 | FABRIC | n3-ethf-lf02 | 10.216.254.5/32 |
 | FABRIC | n3-ethf-lf03 | 10.216.254.6/32 |
@@ -494,20 +597,42 @@
 | FABRIC | n3-ethf-lf24 | 10.216.254.27/32 |
 | FABRIC | n3-ethf-lf25 | 10.216.254.28/32 |
 | FABRIC | n3-ethf-lf26 | 10.216.254.29/32 |
+| FABRIC | n3-ethf-lf27 | 10.216.254.30/32 |
+| FABRIC | n3-ethf-lf28 | 10.216.254.31/32 |
+| FABRIC | n3-ethf-lf29 | 10.216.254.32/32 |
+| FABRIC | n3-ethf-lf30 | 10.216.254.33/32 |
+| FABRIC | n3-ethf-lf31 | 10.216.254.34/32 |
+| FABRIC | n3-ethf-lf32 | 10.216.254.35/32 |
+| FABRIC | n3-ethf-lf33 | 10.216.254.36/32 |
+| FABRIC | n3-ethf-lf34 | 10.216.254.37/32 |
+| FABRIC | n3-ethf-lf35 | 10.216.254.38/32 |
+| FABRIC | n3-ethf-lf36 | 10.216.254.39/32 |
+| FABRIC | n3-ethf-lf37 | 10.216.254.40/32 |
+| FABRIC | n3-ethf-lf38 | 10.216.254.41/32 |
+| FABRIC | n3-ethf-lf39 | 10.216.254.42/32 |
+| FABRIC | n3-ethf-lf40 | 10.216.254.43/32 |
+| FABRIC | n3-ethf-lf41 | 10.216.254.44/32 |
+| FABRIC | n3-ethf-lf42 | 10.216.254.45/32 |
+| FABRIC | n3-ethf-lf43 | 10.216.254.46/32 |
+| FABRIC | n3-ethf-lf44 | 10.216.254.47/32 |
 | FABRIC | n3-ethf-sp01 | 10.216.254.1/32 |
 | FABRIC | n3-ethf-sp02 | 10.216.254.2/32 |
 | FABRIC | n3-ethf-sp03 | 10.216.254.3/32 |
+| FABRIC | n3-eths-lf01 | 10.216.254.48/32 |
+| FABRIC | n3-eths-lf02 | 10.216.254.49/32 |
 
 ### VTEP Loopback VXLAN Tunnel Source Interfaces (VTEPs Only)
 
 | VTEP Loopback Pool | Available Addresses | Assigned addresses | Assigned Address % |
 | ------------------ | ------------------- | ------------------ | ------------------ |
-| 10.255.102.0/24 | 256 | 26 | 10.16 % |
+| 10.255.102.0/24 | 256 | 48 | 18.75 % |
 
 ### VTEP Loopback Node allocation
 
 | POD | Node | Loopback1 |
 | --- | ---- | --------- |
+| FABRIC | n3-ethf-br01 | 10.255.102.50/32 |
+| FABRIC | n3-ethf-br02 | 10.255.102.50/32 |
 | FABRIC | n3-ethf-lf01 | 10.255.102.4/32 |
 | FABRIC | n3-ethf-lf02 | 10.255.102.4/32 |
 | FABRIC | n3-ethf-lf03 | 10.255.102.6/32 |
@@ -534,3 +659,23 @@
 | FABRIC | n3-ethf-lf24 | 10.255.102.26/32 |
 | FABRIC | n3-ethf-lf25 | 10.255.102.28/32 |
 | FABRIC | n3-ethf-lf26 | 10.255.102.28/32 |
+| FABRIC | n3-ethf-lf27 | 10.255.102.30/32 |
+| FABRIC | n3-ethf-lf28 | 10.255.102.30/32 |
+| FABRIC | n3-ethf-lf29 | 10.255.102.32/32 |
+| FABRIC | n3-ethf-lf30 | 10.255.102.32/32 |
+| FABRIC | n3-ethf-lf31 | 10.255.102.34/32 |
+| FABRIC | n3-ethf-lf32 | 10.255.102.34/32 |
+| FABRIC | n3-ethf-lf33 | 10.255.102.36/32 |
+| FABRIC | n3-ethf-lf34 | 10.255.102.36/32 |
+| FABRIC | n3-ethf-lf35 | 10.255.102.38/32 |
+| FABRIC | n3-ethf-lf36 | 10.255.102.38/32 |
+| FABRIC | n3-ethf-lf37 | 10.255.102.40/32 |
+| FABRIC | n3-ethf-lf38 | 10.255.102.40/32 |
+| FABRIC | n3-ethf-lf39 | 10.255.102.42/32 |
+| FABRIC | n3-ethf-lf40 | 10.255.102.42/32 |
+| FABRIC | n3-ethf-lf41 | 10.255.102.44/32 |
+| FABRIC | n3-ethf-lf42 | 10.255.102.44/32 |
+| FABRIC | n3-ethf-lf43 | 10.255.102.46/32 |
+| FABRIC | n3-ethf-lf44 | 10.255.102.46/32 |
+| FABRIC | n3-eths-lf01 | 10.255.102.48/32 |
+| FABRIC | n3-eths-lf02 | 10.255.102.48/32 |

@@ -220,7 +220,7 @@ metadata:
   platform: 7060DX5-64
   fabric_name: FABRIC
 mlag_configuration:
-  domain_id: DC1_L3_LEAFB-ML5
+  domain_id: DC1_L3_LEAFB-ML9
   local_interface: Vlan4094
   peer_address: 10.255.252.17
   peer_link: Port-Channel631
@@ -271,7 +271,7 @@ router_bfd:
     min_rx: 300
     multiplier: 3
 router_bgp:
-  as: '65105'
+  as: '65109'
   router_id: 10.216.254.12
   maximum_paths:
     paths: 16
@@ -283,7 +283,7 @@ router_bgp:
   - name: MLAG-IPv4-UNDERLAY-PEER
     metadata:
       type: ipv4
-    remote_as: '65105'
+    remote_as: '65109'
     description: n3-ethf-lf10
     next_hop_self: true
     send_community: all

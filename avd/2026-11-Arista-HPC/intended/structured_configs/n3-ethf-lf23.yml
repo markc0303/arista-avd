@@ -32,7 +32,7 @@ ethernet_interfaces:
   shutdown: false
   speed: 100g
   mtu: 9214
-  ip_address: 10.216.2.17/31
+  ip_address: 10.216.2.89/31
   metadata:
     peer: n3-ethf-sp01
     peer_interface: Ethernet58/1
@@ -88,7 +88,7 @@ metadata:
   platform: 7050X3
   fabric_name: FABRIC
 mlag_configuration:
-  domain_id: DC1_L3_LEAFB-ML12
+  domain_id: DC1_L3_LEAFB-ML23
   local_interface: Vlan4094
   peer_address: 10.255.252.45
   peer_link: Port-Channel551
@@ -139,7 +139,7 @@ router_bfd:
     min_rx: 300
     multiplier: 3
 router_bgp:
-  as: '65112'
+  as: '65123'
   router_id: 10.216.254.26
   maximum_paths:
     paths: 16
@@ -151,7 +151,7 @@ router_bgp:
   - name: MLAG-IPv4-UNDERLAY-PEER
     metadata:
       type: ipv4
-    remote_as: '65112'
+    remote_as: '65123'
     description: n3-ethf-lf24
     next_hop_self: true
     send_community: all
@@ -176,7 +176,7 @@ router_bgp:
     metadata:
       peer: n3-ethf-lf24
     description: n3-ethf-lf24_Vlan4093
-  - ip_address: 10.216.2.16
+  - ip_address: 10.216.2.88
     peer_group: IPv4-UNDERLAY-PEERS
     remote_as: '65000'
     metadata:

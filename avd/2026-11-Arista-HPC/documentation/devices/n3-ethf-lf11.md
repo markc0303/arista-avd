@@ -200,7 +200,7 @@ Enable password has been disabled
 
 | Domain-id | Local-interface | Peer-address | Peer-link |
 | --------- | --------------- | ------------ | --------- |
-| DC1_L3_LEAFB-ML6 | Vlan4094 | 10.255.252.21 | Port-Channel631 |
+| DC1_L3_LEAFB-ML11 | Vlan4094 | 10.255.252.21 | Port-Channel631 |
 
 Dual primary detection is disabled.
 
@@ -209,7 +209,7 @@ Dual primary detection is disabled.
 ```eos
 !
 mlag configuration
-   domain-id DC1_L3_LEAFB-ML6
+   domain-id DC1_L3_LEAFB-ML11
    local-interface Vlan4094
    peer-address 10.255.252.21
    peer-link Port-Channel631
@@ -605,7 +605,7 @@ ASN Notation: asplain
 
 | BGP AS | Router ID |
 | ------ | --------- |
-| 65106 | 10.216.254.14 |
+| 65111 | 10.216.254.14 |
 
 | BGP Tuning |
 | ---------- |
@@ -638,7 +638,7 @@ ASN Notation: asplain
 | Settings | Value |
 | -------- | ----- |
 | Address Family | ipv4 |
-| Remote AS | 65106 |
+| Remote AS | 65111 |
 | Next-hop self | True |
 | Send community | all |
 | Maximum routes | 256000 |
@@ -676,7 +676,7 @@ ASN Notation: asplain
 
 ```eos
 !
-router bgp 65106
+router bgp 65111
    router-id 10.216.254.14
    no bgp default ipv4-unicast
    maximum-paths 16 ecmp 16
@@ -690,7 +690,7 @@ router bgp 65106
    neighbor IPv4-UNDERLAY-PEERS send-community
    neighbor IPv4-UNDERLAY-PEERS maximum-routes 256000
    neighbor MLAG-IPv4-UNDERLAY-PEER peer group
-   neighbor MLAG-IPv4-UNDERLAY-PEER remote-as 65106
+   neighbor MLAG-IPv4-UNDERLAY-PEER remote-as 65111
    neighbor MLAG-IPv4-UNDERLAY-PEER next-hop-self
    neighbor MLAG-IPv4-UNDERLAY-PEER description n3-ethf-lf12
    neighbor MLAG-IPv4-UNDERLAY-PEER route-map RM-MLAG-PEER-IN in
