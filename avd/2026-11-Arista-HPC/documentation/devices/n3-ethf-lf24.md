@@ -3,6 +3,7 @@
 ## Table of Contents
 
 - [Management](#management)
+  - [Banner](#banner)
   - [Management Interfaces](#management-interfaces)
   - [IP Name Servers](#ip-name-servers)
   - [Domain Lookup](#domain-lookup)
@@ -51,6 +52,22 @@
 
 ## Management
 
+### Banner
+
+#### Login Banner
+
+```text
+You are now accessing an information system of Chunghwa Telecom.
+As a condition of access to this system, you agree that your access will be monitored and logged.
+Any access without prior authorization might incur legal action taken by Chunghwa Telecom.
+```
+
+#### MOTD Banner
+
+```text
+Welcome to Arista EOS.
+```
+
 ### Management Interfaces
 
 #### Management Interfaces Summary
@@ -59,7 +76,7 @@
 
 | Management Interface | Description | Type | VRF | IP Address | Gateway |
 | -------------------- | ----------- | ---- | --- | ---------- | ------- |
-| Management1 | OOB_MANAGEMENT | oob | MGMT | 10.219.32.27/24 | 172.20.96.1 |
+| Management1 | OOB_MANAGEMENT | oob | MGMT | 10.219.32.27/22 | 10.219.35.254 |
 
 ##### IPv6
 
@@ -75,7 +92,7 @@ interface Management1
    description OOB_MANAGEMENT
    no shutdown
    vrf MGMT
-   ip address 10.219.32.27/24
+   ip address 10.219.32.27/22
 ```
 
 ### IP Name Servers
@@ -354,7 +371,7 @@ interface Port-Channel551
 | Interface | Description | VRF | IP Address |
 | --------- | ----------- | --- | ---------- |
 | Loopback0 | ROUTER_ID | default | 10.216.254.27/32 |
-| Loopback1 | VXLAN_TUNNEL_SOURCE | default | 10.255.102.26/32 |
+| Loopback1 | VXLAN_TUNNEL_SOURCE | default | 10.216.255.26/32 |
 
 ##### IPv6
 
@@ -375,7 +392,7 @@ interface Loopback0
 interface Loopback1
    description VXLAN_TUNNEL_SOURCE
    no shutdown
-   ip address 10.255.102.26/32
+   ip address 10.216.255.26/32
 ```
 
 ### VLAN Interfaces
@@ -489,13 +506,13 @@ ip routing vrf MGMT
 
 | VRF | Destination Prefix | Next Hop IP | Exit interface | Administrative Distance | Tag | Route Name | Metric |
 | --- | ------------------ | ----------- | -------------- | ----------------------- | --- | ---------- | ------ |
-| MGMT | 0.0.0.0/0 | 172.20.96.1 | - | 1 | - | - | - |
+| MGMT | 0.0.0.0/0 | 10.219.35.254 | - | 1 | - | - | - |
 
 #### Static Routes Device Configuration
 
 ```eos
 !
-ip route vrf MGMT 0.0.0.0/0 172.20.96.1
+ip route vrf MGMT 0.0.0.0/0 10.219.35.254
 ```
 
 ### Router BGP
@@ -647,7 +664,7 @@ router bfd
 | Sequence | Action |
 | -------- | ------ |
 | 10 | permit 10.216.254.0/24 eq 32 |
-| 20 | permit 10.255.102.0/24 eq 32 |
+| 20 | permit 10.216.255.0/24 eq 32 |
 
 #### Prefix-lists Device Configuration
 
@@ -655,7 +672,7 @@ router bfd
 !
 ip prefix-list PL-LOOPBACKS-EVPN-OVERLAY
    seq 10 permit 10.216.254.0/24 eq 32
-   seq 20 permit 10.255.102.0/24 eq 32
+   seq 20 permit 10.216.255.0/24 eq 32
 ```
 
 ### Route-maps

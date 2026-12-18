@@ -3,6 +3,7 @@
 ## Table of Contents
 
 - [Management](#management)
+  - [Banner](#banner)
   - [Management Interfaces](#management-interfaces)
   - [IP Name Servers](#ip-name-servers)
   - [Domain Lookup](#domain-lookup)
@@ -39,6 +40,22 @@
 
 ## Management
 
+### Banner
+
+#### Login Banner
+
+```text
+You are now accessing an information system of Chunghwa Telecom.
+As a condition of access to this system, you agree that your access will be monitored and logged.
+Any access without prior authorization might incur legal action taken by Chunghwa Telecom.
+```
+
+#### MOTD Banner
+
+```text
+Welcome to Arista EOS.
+```
+
 ### Management Interfaces
 
 #### Management Interfaces Summary
@@ -47,7 +64,7 @@
 
 | Management Interface | Description | Type | VRF | IP Address | Gateway |
 | -------------------- | ----------- | ---- | --- | ---------- | ------- |
-| Management1 | OOB_MANAGEMENT | oob | MGMT | 10.219.32.2/24 | 172.20.96.1 |
+| Management1 | OOB_MANAGEMENT | oob | MGMT | 10.219.32.2/22 | 10.219.35.254 |
 
 ##### IPv6
 
@@ -63,7 +80,7 @@ interface Management1
    description OOB_MANAGEMENT
    no shutdown
    vrf MGMT
-   ip address 10.219.32.2/24
+   ip address 10.219.32.2/22
 ```
 
 ### IP Name Servers
@@ -986,13 +1003,13 @@ ip routing vrf MGMT
 
 | VRF | Destination Prefix | Next Hop IP | Exit interface | Administrative Distance | Tag | Route Name | Metric |
 | --- | ------------------ | ----------- | -------------- | ----------------------- | --- | ---------- | ------ |
-| MGMT | 0.0.0.0/0 | 172.20.96.1 | - | 1 | - | - | - |
+| MGMT | 0.0.0.0/0 | 10.219.35.254 | - | 1 | - | - | - |
 
 #### Static Routes Device Configuration
 
 ```eos
 !
-ip route vrf MGMT 0.0.0.0/0 172.20.96.1
+ip route vrf MGMT 0.0.0.0/0 10.219.35.254
 ```
 
 ### Router BGP

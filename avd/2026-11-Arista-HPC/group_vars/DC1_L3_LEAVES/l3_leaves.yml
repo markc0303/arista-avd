@@ -4,7 +4,7 @@ l3leaf:
   defaults:
     loopback_ipv4_pool: 10.216.254.0/24
     loopback_ipv4_offset: 3
-    vtep_loopback_ipv4_pool: 10.255.102.0/24
+    vtep_loopback_ipv4_pool: 10.216.255.0/24
     uplink_switches: [ n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp03]
     uplink_ipv4_pool: 10.216.0.0/22
     mlag_peer_ipv4_pool: 10.255.252.0/24
@@ -26,7 +26,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf01
           id: 1
-          mgmt_ip: 10.219.32.4/24
+          mgmt_ip: 10.219.32.4/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1, Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1, Ethernet1/1, Ethernet2/1, Ethernet3/1, Ethernet4/1]
           uplink_interface_speed: "400g"
@@ -34,7 +34,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf02
           id: 2
-          mgmt_ip: 10.219.32.5/24
+          mgmt_ip: 10.219.32.5/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1, Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1, Ethernet5/1, Ethernet6/1, Ethernet7/1, Ethernet8/1]
           uplink_interface_speed: "400g"
@@ -49,7 +49,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf03
           id: 3
-          mgmt_ip: 10.219.32.6/24
+          mgmt_ip: 10.219.32.6/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1, Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1, Ethernet9/1, Ethernet10/1, Ethernet11/1, Ethernet12/1]
           uplink_interface_speed: "400g"
@@ -57,7 +57,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf04
           id: 4
-          mgmt_ip: 10.219.32.7/24
+          mgmt_ip: 10.219.32.7/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1, Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1, Ethernet13/1, Ethernet14/1, Ethernet15/1, Ethernet16/1]
           uplink_interface_speed: "400g"
@@ -72,7 +72,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf05
           id: 5
-          mgmt_ip: 10.219.32.8/24
+          mgmt_ip: 10.219.32.8/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1, Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1, Ethernet17/1, Ethernet18/1, Ethernet19/1, Ethernet20/1]
           uplink_interface_speed: "400g"
@@ -80,7 +80,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf06
           id: 6
-          mgmt_ip: 10.219.32.9/24
+          mgmt_ip: 10.219.32.9/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1, Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1, Ethernet21/1, Ethernet22/1, Ethernet23/1, Ethernet24/1]
           uplink_interface_speed: "400g"
@@ -95,7 +95,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf07
           id: 7
-          mgmt_ip: 10.219.32.10/24
+          mgmt_ip: 10.219.32.10/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1, Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1, Ethernet25/1, Ethernet26/1, Ethernet27/1, Ethernet28/1]
           uplink_interface_speed: "400g"
@@ -103,7 +103,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf08
           id: 8
-          mgmt_ip: 10.219.32.11/24
+          mgmt_ip: 10.219.32.11/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1, Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1, Ethernet29/1, Ethernet30/1, Ethernet31/1, Ethernet32/1]
           uplink_interface_speed: "400g"
@@ -118,7 +118,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf09
           id: 9
-          mgmt_ip: 10.219.32.12/24
+          mgmt_ip: 10.219.32.12/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1, Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1, Ethernet33/1, Ethernet34/1, Ethernet35/1, Ethernet36/1]
           uplink_interface_speed: "400g"
@@ -126,7 +126,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf10
           id: 10
-          mgmt_ip: 10.219.32.13/24
+          mgmt_ip: 10.219.32.13/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1, Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1, Ethernet37/1, Ethernet38/1, Ethernet39/1, Ethernet40/1]
           uplink_interface_speed: "400g"
@@ -141,7 +141,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf11
           id: 11
-          mgmt_ip: 10.219.32.14/24
+          mgmt_ip: 10.219.32.14/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1, Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1, Ethernet41/1, Ethernet42/1, Ethernet43/1, Ethernet44/1]
           uplink_interface_speed: "400g"
@@ -149,7 +149,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf12
           id: 12
-          mgmt_ip: 10.219.32.15/24
+          mgmt_ip: 10.219.32.15/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1, Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1, Ethernet45/1, Ethernet46/1, Ethernet47/1, Ethernet48/1]
           uplink_interface_speed: "400g"
@@ -164,7 +164,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf13
           id: 13
-          mgmt_ip: 10.219.32.16/24
+          mgmt_ip: 10.219.32.16/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1, Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1, Ethernet49/1, Ethernet50/1, Ethernet51/1, Ethernet52/1]
           uplink_interface_speed: "400g"
@@ -172,7 +172,7 @@ l3leaf:
           mlag_interfaces: [Ethernet63-64/1]
         - name: n3-ethf-lf14
           id: 14
-          mgmt_ip: 10.219.32.17/24
+          mgmt_ip: 10.219.32.17/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp01, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp02, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03, n3-ethf-sp03]
           uplink_switch_interfaces: [Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1, Ethernet53/1, Ethernet54/1, Ethernet55/1, Ethernet56/1]
           uplink_interface_speed: "400g"
@@ -188,7 +188,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf15
           id: 15
-          mgmt_ip: 10.219.32.18/24
+          mgmt_ip: 10.219.32.18/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet57/1]
           uplink_switch_interface_speed: "100g-2"
@@ -197,7 +197,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf16
           id: 16
-          mgmt_ip: 10.219.32.19/24
+          mgmt_ip: 10.219.32.19/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet57/1]
           uplink_switch_interface_speed: "100g-2"
@@ -214,7 +214,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf17
           id: 17
-          mgmt_ip: 10.219.32.20/24
+          mgmt_ip: 10.219.32.20/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet57/3]
           uplink_switch_interface_speed: "100g-2"
@@ -223,7 +223,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf18
           id: 18
-          mgmt_ip: 10.219.32.21/24
+          mgmt_ip: 10.219.32.21/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet57/3]
           uplink_switch_interface_speed: "100g-2"
@@ -240,7 +240,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf19
           id: 19
-          mgmt_ip: 10.219.32.22/24
+          mgmt_ip: 10.219.32.22/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet57/5]
           uplink_switch_interface_speed: "100g-2"
@@ -249,7 +249,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf20
           id: 20
-          mgmt_ip: 10.219.32.23/24
+          mgmt_ip: 10.219.32.23/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet57/5]
           uplink_switch_interface_speed: "100g-2"
@@ -266,7 +266,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf21
           id: 21
-          mgmt_ip: 10.219.32.24/24
+          mgmt_ip: 10.219.32.24/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet57/7]
           uplink_switch_interface_speed: "100g-2"
@@ -275,7 +275,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf22
           id: 22
-          mgmt_ip: 10.219.32.25/24
+          mgmt_ip: 10.219.32.25/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet57/7]
           uplink_switch_interface_speed: "100g-2"
@@ -292,7 +292,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf23
           id: 23
-          mgmt_ip: 10.219.32.26/24
+          mgmt_ip: 10.219.32.26/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet58/1]
           uplink_switch_interface_speed: "100g-2"
@@ -301,7 +301,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf24
           id: 24
-          mgmt_ip: 10.219.32.27/24
+          mgmt_ip: 10.219.32.27/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet58/1]
           uplink_switch_interface_speed: "100g-2"
@@ -318,7 +318,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf25
           id: 25
-          mgmt_ip: 10.219.32.28/24
+          mgmt_ip: 10.219.32.28/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet58/3]
           uplink_switch_interface_speed: "100g-2"
@@ -327,7 +327,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf26
           id: 26
-          mgmt_ip: 10.219.32.29/24
+          mgmt_ip: 10.219.32.29/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet58/3]
           uplink_switch_interface_speed: "100g-2"
@@ -344,7 +344,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf27
           id: 27
-          mgmt_ip: 10.219.32.30/24
+          mgmt_ip: 10.219.32.30/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet59/1]
           uplink_switch_interface_speed: "100g-2"
@@ -353,7 +353,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf28
           id: 28
-          mgmt_ip: 10.219.32.31/24
+          mgmt_ip: 10.219.32.31/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet59/1]
           uplink_switch_interface_speed: "100g-2"
@@ -370,7 +370,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf29
           id: 29
-          mgmt_ip: 10.219.32.32/24
+          mgmt_ip: 10.219.32.32/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet59/3]
           uplink_switch_interface_speed: "100g-2"
@@ -379,7 +379,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf30
           id: 30
-          mgmt_ip: 10.219.32.33/24
+          mgmt_ip: 10.219.32.33/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet59/3]
           uplink_switch_interface_speed: "100g-2"
@@ -396,7 +396,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf31
           id: 31
-          mgmt_ip: 10.219.32.34/24
+          mgmt_ip: 10.219.32.34/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet59/5]
           uplink_switch_interface_speed: "100g-2"
@@ -405,7 +405,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf32
           id: 32
-          mgmt_ip: 10.219.32.35/24
+          mgmt_ip: 10.219.32.35/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet59/5]
           uplink_switch_interface_speed: "100g-2"
@@ -422,7 +422,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf33
           id: 33
-          mgmt_ip: 10.219.32.36/24
+          mgmt_ip: 10.219.32.36/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet59/7]
           uplink_switch_interface_speed: "100g-2"
@@ -431,7 +431,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf34
           id: 34
-          mgmt_ip: 10.219.32.37/24
+          mgmt_ip: 10.219.32.37/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet59/7]
           uplink_switch_interface_speed: "100g-2"
@@ -448,7 +448,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf35
           id: 35
-          mgmt_ip: 10.219.32.38/24
+          mgmt_ip: 10.219.32.38/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet60/1]
           uplink_switch_interface_speed: "100g-2"
@@ -457,7 +457,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf36
           id: 36
-          mgmt_ip: 10.219.32.39/24
+          mgmt_ip: 10.219.32.39/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet60/1]
           uplink_switch_interface_speed: "100g-2"
@@ -474,7 +474,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf37
           id: 37
-          mgmt_ip: 10.219.32.40/24
+          mgmt_ip: 10.219.32.40/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet63/1]
           uplink_switch_interface_speed: "100g-2"
@@ -483,7 +483,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf38
           id: 38
-          mgmt_ip: 10.219.32.41/24
+          mgmt_ip: 10.219.32.41/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet63/1]
           uplink_switch_interface_speed: "100g-2"
@@ -500,7 +500,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf39
           id: 39
-          mgmt_ip: 10.219.32.42/24
+          mgmt_ip: 10.219.32.42/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet61/1]
           uplink_switch_interface_speed: "100g-2"
@@ -509,7 +509,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf40
           id: 40
-          mgmt_ip: 10.219.32.43/24
+          mgmt_ip: 10.219.32.43/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet61/1]
           uplink_switch_interface_speed: "100g-2"
@@ -526,7 +526,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf41
           id: 41
-          mgmt_ip: 10.219.32.44/24
+          mgmt_ip: 10.219.32.44/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet61/3, Ethernet61/3]
           uplink_switch_interface_speed: "100g-2"
@@ -535,7 +535,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf42
           id: 42
-          mgmt_ip: 10.219.32.45/24
+          mgmt_ip: 10.219.32.45/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet61/5, Ethernet61/5]
           uplink_switch_interface_speed: "100g-2"
@@ -552,7 +552,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-lf43
           id: 43
-          mgmt_ip: 10.219.32.46/24
+          mgmt_ip: 10.219.32.46/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet61/7, Ethernet61/7]
           uplink_switch_interface_speed: "100g-2"
@@ -561,7 +561,7 @@ l3leaf:
           mlag_interfaces: [Ethernet55-56/1]
         - name: n3-ethf-lf44
           id: 44
-          mgmt_ip: 10.219.32.47/24
+          mgmt_ip: 10.219.32.47/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet62/1, Ethernet62/1]
           uplink_switch_interface_speed: "100g-2"
@@ -578,7 +578,7 @@ l3leaf:
       nodes:
         - name: n3-eths-lf01
           id: 45
-          mgmt_ip: 10.219.32.48/24
+          mgmt_ip: 10.219.32.48/22
           uplink_switches: [n3-ethf-sp01]
           uplink_switch_interfaces: [Ethernet64/1]
           uplink_switch_interface_speed: "100g-2"
@@ -587,7 +587,7 @@ l3leaf:
           mlag_interfaces: [Ethernet31-32/1]
         - name: n3-eths-lf02
           id: 46
-          mgmt_ip: 10.219.32.49/24
+          mgmt_ip: 10.219.32.49/22
           uplink_switches: [n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet64/1]
           uplink_switch_interface_speed: "100g-2"
@@ -604,7 +604,7 @@ l3leaf:
       nodes:
         - name: n3-ethf-br01
           id: 47
-          mgmt_ip: 10.219.32.50/24
+          mgmt_ip: 10.219.32.50/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet58/5, Ethernet58/5]
           uplink_switch_interface_speed: "100g-2"
@@ -613,7 +613,7 @@ l3leaf:
           mlag_interfaces: [Ethernet31-32/1]
         - name: n3-ethf-br02
           id: 48
-          mgmt_ip: 10.219.32.51/24
+          mgmt_ip: 10.219.32.51/22
           uplink_switches: [n3-ethf-sp01, n3-ethf-sp02]
           uplink_switch_interfaces: [Ethernet60/3, Ethernet60/3]
           uplink_switch_interface_speed: "100g-2"

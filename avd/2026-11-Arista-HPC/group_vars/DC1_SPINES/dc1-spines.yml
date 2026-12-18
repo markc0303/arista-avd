@@ -17,10 +17,10 @@ spine:
   nodes:
     - name: n3-ethf-sp01
       id: 1
-      mgmt_ip: 10.219.32.1/24        
+      mgmt_ip: 10.219.32.1/22       
     - name: n3-ethf-sp02
       id: 2
-      mgmt_ip: 10.219.32.2/24
+      mgmt_ip: 10.219.32.2/22
     - name: n3-ethf-sp03
       id: 3
-      mgmt_ip: 10.219.32.3/24
+      mgmt_ip: 10.219.32.3/22

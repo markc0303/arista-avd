@@ -17,57 +17,57 @@
 
 | POD | Type | Node | Management IP | Platform | Provisioned in CloudVision | Serial Number |
 | --- | ---- | ---- | ------------- | -------- | -------------------------- | ------------- |
-| FABRIC | l3leaf | n3-ethf-br01 | 10.219.32.50/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-br02 | 10.219.32.51/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf01 | 10.219.32.4/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf02 | 10.219.32.5/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf03 | 10.219.32.6/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf04 | 10.219.32.7/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf05 | 10.219.32.8/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf06 | 10.219.32.9/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf07 | 10.219.32.10/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf08 | 10.219.32.11/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf09 | 10.219.32.12/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf10 | 10.219.32.13/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf11 | 10.219.32.14/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf12 | 10.219.32.15/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf13 | 10.219.32.16/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf14 | 10.219.32.17/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf15 | 10.219.32.18/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf16 | 10.219.32.19/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf17 | 10.219.32.20/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf18 | 10.219.32.21/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf19 | 10.219.32.22/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf20 | 10.219.32.23/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf21 | 10.219.32.24/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf22 | 10.219.32.25/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf23 | 10.219.32.26/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf24 | 10.219.32.27/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf25 | 10.219.32.28/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf26 | 10.219.32.29/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf27 | 10.219.32.30/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf28 | 10.219.32.31/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf29 | 10.219.32.32/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf30 | 10.219.32.33/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf31 | 10.219.32.34/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf32 | 10.219.32.35/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf33 | 10.219.32.36/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf34 | 10.219.32.37/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf35 | 10.219.32.38/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf36 | 10.219.32.39/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf37 | 10.219.32.40/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf38 | 10.219.32.41/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf39 | 10.219.32.42/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf40 | 10.219.32.43/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf41 | 10.219.32.44/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf42 | 10.219.32.45/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf43 | 10.219.32.46/24 | 7050X3 | Provisioned | - |
-| FABRIC | l3leaf | n3-ethf-lf44 | 10.219.32.47/24 | 7050X3 | Provisioned | - |
-| FABRIC | spine | n3-ethf-sp01 | 10.219.32.1/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | spine | n3-ethf-sp02 | 10.219.32.2/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | spine | n3-ethf-sp03 | 10.219.32.3/24 | 7060DX5-64 | Provisioned | - |
-| FABRIC | l3leaf | n3-eths-lf01 | 10.219.32.48/24 | 7050CX3 | Provisioned | - |
-| FABRIC | l3leaf | n3-eths-lf02 | 10.219.32.49/24 | 7050CX3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-br01 | 10.219.32.50/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-br02 | 10.219.32.51/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf01 | 10.219.32.4/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf02 | 10.219.32.5/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf03 | 10.219.32.6/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf04 | 10.219.32.7/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf05 | 10.219.32.8/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf06 | 10.219.32.9/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf07 | 10.219.32.10/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf08 | 10.219.32.11/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf09 | 10.219.32.12/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf10 | 10.219.32.13/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf11 | 10.219.32.14/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf12 | 10.219.32.15/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf13 | 10.219.32.16/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf14 | 10.219.32.17/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf15 | 10.219.32.18/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf16 | 10.219.32.19/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf17 | 10.219.32.20/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf18 | 10.219.32.21/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf19 | 10.219.32.22/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf20 | 10.219.32.23/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf21 | 10.219.32.24/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf22 | 10.219.32.25/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf23 | 10.219.32.26/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf24 | 10.219.32.27/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf25 | 10.219.32.28/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf26 | 10.219.32.29/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf27 | 10.219.32.30/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf28 | 10.219.32.31/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf29 | 10.219.32.32/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf30 | 10.219.32.33/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf31 | 10.219.32.34/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf32 | 10.219.32.35/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf33 | 10.219.32.36/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf34 | 10.219.32.37/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf35 | 10.219.32.38/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf36 | 10.219.32.39/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf37 | 10.219.32.40/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf38 | 10.219.32.41/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf39 | 10.219.32.42/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf40 | 10.219.32.43/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf41 | 10.219.32.44/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf42 | 10.219.32.45/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf43 | 10.219.32.46/22 | 7050X3 | Provisioned | - |
+| FABRIC | l3leaf | n3-ethf-lf44 | 10.219.32.47/22 | 7050X3 | Provisioned | - |
+| FABRIC | spine | n3-ethf-sp01 | 10.219.32.1/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | spine | n3-ethf-sp02 | 10.219.32.2/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | spine | n3-ethf-sp03 | 10.219.32.3/22 | 7060DX5-64 | Provisioned | - |
+| FABRIC | l3leaf | n3-eths-lf01 | 10.219.32.48/22 | 7050CX3 | Provisioned | - |
+| FABRIC | l3leaf | n3-eths-lf02 | 10.219.32.49/22 | 7050CX3 | Provisioned | - |
 
 > Provision status is based on Ansible inventory declaration and do not represent real status from CloudVision.
 
@@ -625,57 +625,57 @@
 
 | VTEP Loopback Pool | Available Addresses | Assigned addresses | Assigned Address % |
 | ------------------ | ------------------- | ------------------ | ------------------ |
-| 10.255.102.0/24 | 256 | 48 | 18.75 % |
+| 10.216.255.0/24 | 256 | 48 | 18.75 % |
 
 ### VTEP Loopback Node allocation
 
 | POD | Node | Loopback1 |
 | --- | ---- | --------- |
-| FABRIC | n3-ethf-br01 | 10.255.102.50/32 |
-| FABRIC | n3-ethf-br02 | 10.255.102.50/32 |
-| FABRIC | n3-ethf-lf01 | 10.255.102.4/32 |
-| FABRIC | n3-ethf-lf02 | 10.255.102.4/32 |
-| FABRIC | n3-ethf-lf03 | 10.255.102.6/32 |
-| FABRIC | n3-ethf-lf04 | 10.255.102.6/32 |
-| FABRIC | n3-ethf-lf05 | 10.255.102.8/32 |
-| FABRIC | n3-ethf-lf06 | 10.255.102.8/32 |
-| FABRIC | n3-ethf-lf07 | 10.255.102.10/32 |
-| FABRIC | n3-ethf-lf08 | 10.255.102.10/32 |
-| FABRIC | n3-ethf-lf09 | 10.255.102.12/32 |
-| FABRIC | n3-ethf-lf10 | 10.255.102.12/32 |
-| FABRIC | n3-ethf-lf11 | 10.255.102.14/32 |
-| FABRIC | n3-ethf-lf12 | 10.255.102.14/32 |
-| FABRIC | n3-ethf-lf13 | 10.255.102.16/32 |
-| FABRIC | n3-ethf-lf14 | 10.255.102.16/32 |
-| FABRIC | n3-ethf-lf15 | 10.255.102.18/32 |
-| FABRIC | n3-ethf-lf16 | 10.255.102.18/32 |
-| FABRIC | n3-ethf-lf17 | 10.255.102.20/32 |
-| FABRIC | n3-ethf-lf18 | 10.255.102.20/32 |
-| FABRIC | n3-ethf-lf19 | 10.255.102.22/32 |
-| FABRIC | n3-ethf-lf20 | 10.255.102.22/32 |
-| FABRIC | n3-ethf-lf21 | 10.255.102.24/32 |
-| FABRIC | n3-ethf-lf22 | 10.255.102.24/32 |
-| FABRIC | n3-ethf-lf23 | 10.255.102.26/32 |
-| FABRIC | n3-ethf-lf24 | 10.255.102.26/32 |
-| FABRIC | n3-ethf-lf25 | 10.255.102.28/32 |
-| FABRIC | n3-ethf-lf26 | 10.255.102.28/32 |
-| FABRIC | n3-ethf-lf27 | 10.255.102.30/32 |
-| FABRIC | n3-ethf-lf28 | 10.255.102.30/32 |
-| FABRIC | n3-ethf-lf29 | 10.255.102.32/32 |
-| FABRIC | n3-ethf-lf30 | 10.255.102.32/32 |
-| FABRIC | n3-ethf-lf31 | 10.255.102.34/32 |
-| FABRIC | n3-ethf-lf32 | 10.255.102.34/32 |
-| FABRIC | n3-ethf-lf33 | 10.255.102.36/32 |
-| FABRIC | n3-ethf-lf34 | 10.255.102.36/32 |
-| FABRIC | n3-ethf-lf35 | 10.255.102.38/32 |
-| FABRIC | n3-ethf-lf36 | 10.255.102.38/32 |
-| FABRIC | n3-ethf-lf37 | 10.255.102.40/32 |
-| FABRIC | n3-ethf-lf38 | 10.255.102.40/32 |
-| FABRIC | n3-ethf-lf39 | 10.255.102.42/32 |
-| FABRIC | n3-ethf-lf40 | 10.255.102.42/32 |
-| FABRIC | n3-ethf-lf41 | 10.255.102.44/32 |
-| FABRIC | n3-ethf-lf42 | 10.255.102.44/32 |
-| FABRIC | n3-ethf-lf43 | 10.255.102.46/32 |
-| FABRIC | n3-ethf-lf44 | 10.255.102.46/32 |
-| FABRIC | n3-eths-lf01 | 10.255.102.48/32 |
-| FABRIC | n3-eths-lf02 | 10.255.102.48/32 |
+| FABRIC | n3-ethf-br01 | 10.216.255.50/32 |
+| FABRIC | n3-ethf-br02 | 10.216.255.50/32 |
+| FABRIC | n3-ethf-lf01 | 10.216.255.4/32 |
+| FABRIC | n3-ethf-lf02 | 10.216.255.4/32 |
+| FABRIC | n3-ethf-lf03 | 10.216.255.6/32 |
+| FABRIC | n3-ethf-lf04 | 10.216.255.6/32 |
+| FABRIC | n3-ethf-lf05 | 10.216.255.8/32 |
+| FABRIC | n3-ethf-lf06 | 10.216.255.8/32 |
+| FABRIC | n3-ethf-lf07 | 10.216.255.10/32 |
+| FABRIC | n3-ethf-lf08 | 10.216.255.10/32 |
+| FABRIC | n3-ethf-lf09 | 10.216.255.12/32 |
+| FABRIC | n3-ethf-lf10 | 10.216.255.12/32 |
+| FABRIC | n3-ethf-lf11 | 10.216.255.14/32 |
+| FABRIC | n3-ethf-lf12 | 10.216.255.14/32 |
+| FABRIC | n3-ethf-lf13 | 10.216.255.16/32 |
+| FABRIC | n3-ethf-lf14 | 10.216.255.16/32 |
+| FABRIC | n3-ethf-lf15 | 10.216.255.18/32 |
+| FABRIC | n3-ethf-lf16 | 10.216.255.18/32 |
+| FABRIC | n3-ethf-lf17 | 10.216.255.20/32 |
+| FABRIC | n3-ethf-lf18 | 10.216.255.20/32 |
+| FABRIC | n3-ethf-lf19 | 10.216.255.22/32 |
+| FABRIC | n3-ethf-lf20 | 10.216.255.22/32 |
+| FABRIC | n3-ethf-lf21 | 10.216.255.24/32 |
+| FABRIC | n3-ethf-lf22 | 10.216.255.24/32 |
+| FABRIC | n3-ethf-lf23 | 10.216.255.26/32 |
+| FABRIC | n3-ethf-lf24 | 10.216.255.26/32 |
+| FABRIC | n3-ethf-lf25 | 10.216.255.28/32 |
+| FABRIC | n3-ethf-lf26 | 10.216.255.28/32 |
+| FABRIC | n3-ethf-lf27 | 10.216.255.30/32 |
+| FABRIC | n3-ethf-lf28 | 10.216.255.30/32 |
+| FABRIC | n3-ethf-lf29 | 10.216.255.32/32 |
+| FABRIC | n3-ethf-lf30 | 10.216.255.32/32 |
+| FABRIC | n3-ethf-lf31 | 10.216.255.34/32 |
+| FABRIC | n3-ethf-lf32 | 10.216.255.34/32 |
+| FABRIC | n3-ethf-lf33 | 10.216.255.36/32 |
+| FABRIC | n3-ethf-lf34 | 10.216.255.36/32 |
+| FABRIC | n3-ethf-lf35 | 10.216.255.38/32 |
+| FABRIC | n3-ethf-lf36 | 10.216.255.38/32 |
+| FABRIC | n3-ethf-lf37 | 10.216.255.40/32 |
+| FABRIC | n3-ethf-lf38 | 10.216.255.40/32 |
+| FABRIC | n3-ethf-lf39 | 10.216.255.42/32 |
+| FABRIC | n3-ethf-lf40 | 10.216.255.42/32 |
+| FABRIC | n3-ethf-lf41 | 10.216.255.44/32 |
+| FABRIC | n3-ethf-lf42 | 10.216.255.44/32 |
+| FABRIC | n3-ethf-lf43 | 10.216.255.46/32 |
+| FABRIC | n3-ethf-lf44 | 10.216.255.46/32 |
+| FABRIC | n3-eths-lf01 | 10.216.255.48/32 |
+| FABRIC | n3-eths-lf02 | 10.216.255.48/32 |
